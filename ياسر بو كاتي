@@ -1,0 +1,1566 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>YASER ANATOMY 919</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Cinzel:wght@700;900&display=swap" rel="stylesheet">
+<style>
+  :root {
+    /* يمكنك تغيير رابط الصورة أدناه بأي صورة خلفية لهجوم العمالقة محفوظة على جهازك أو من الإنترنت */
+    --bg-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%201400%20900%27%20width%3D%271400%27%20height%3D%27900%27%3E%0A%20%20%3Cdefs%3E%0A%20%20%20%20%3CradialGradient%20id%3D%27bgGrad%27%20cx%3D%2750%25%27%20cy%3D%2742%25%27%20r%3D%2765%25%27%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%270%25%27%20stop-color%3D%27%230f2238%27/%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%2755%25%27%20stop-color%3D%27%23070d17%27/%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%27100%25%27%20stop-color%3D%27%2303050a%27/%3E%0A%20%20%20%20%3C/radialGradient%3E%0A%20%20%20%20%3CradialGradient%20id%3D%27glowGold%27%20cx%3D%2730%25%27%20cy%3D%2730%25%27%20r%3D%2740%25%27%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%270%25%27%20stop-color%3D%27%23d4af37%27%20stop-opacity%3D%270.14%27/%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%27100%25%27%20stop-color%3D%27%23d4af37%27%20stop-opacity%3D%270%27/%3E%0A%20%20%20%20%3C/radialGradient%3E%0A%20%20%20%20%3CradialGradient%20id%3D%27glowEmerald%27%20cx%3D%2775%25%27%20cy%3D%2765%25%27%20r%3D%2742%25%27%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%270%25%27%20stop-color%3D%27%232ea376%27%20stop-opacity%3D%270.15%27/%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%27100%25%27%20stop-color%3D%27%232ea376%27%20stop-opacity%3D%270%27/%3E%0A%20%20%20%20%3C/radialGradient%3E%0A%20%20%3C/defs%3E%0A%20%20%3Crect%20width%3D%271400%27%20height%3D%27900%27%20fill%3D%27url%28%23bgGrad%29%27/%3E%0A%20%20%3Crect%20width%3D%271400%27%20height%3D%27900%27%20fill%3D%27url%28%23glowGold%29%27/%3E%0A%20%20%3Crect%20width%3D%271400%27%20height%3D%27900%27%20fill%3D%27url%28%23glowEmerald%29%27/%3E%0A%20%20%3C%21--%20Fine%20anatomical%20grid%20/%20contour%20arcs%20--%3E%0A%20%20%3Cg%20fill%3D%27none%27%20stroke%3D%27%23d4af37%27%20stroke-opacity%3D%270.07%27%20stroke-width%3D%271%27%3E%0A%20%20%20%20%3Cellipse%20cx%3D%27700%27%20cy%3D%27450%27%20rx%3D%27540%27%20ry%3D%27330%27/%3E%0A%20%20%20%20%3Cellipse%20cx%3D%27700%27%20cy%3D%27450%27%20rx%3D%27410%27%20ry%3D%27250%27/%3E%0A%20%20%20%20%3Cellipse%20cx%3D%27700%27%20cy%3D%27450%27%20rx%3D%27270%27%20ry%3D%27165%27/%3E%0A%20%20%20%20%3Cline%20x1%3D%27120%27%20y1%3D%27450%27%20x2%3D%271280%27%20y2%3D%27450%27%20stroke-dasharray%3D%276%208%27/%3E%0A%20%20%20%20%3Cline%20x1%3D%27700%27%20y1%3D%2780%27%20x2%3D%27700%27%20y2%3D%27820%27%20stroke-dasharray%3D%276%208%27/%3E%0A%20%20%3C/g%3E%0A%20%20%3C%21--%20Stylized%20anatomical%20brain%20%26%20neural%20tracts%20silhouette%20--%3E%0A%20%20%3Cg%20fill%3D%27none%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%0A%20%20%20%20%3Cpath%20d%3D%27M420%2C460%20C390%2C340%20470%2C220%20610%2C205%20C670%2C198%20730%2C205%20785%2C220%20C910%2C250%20985%2C355%20960%2C475%20C945%2C545%20895%2C595%20825%2C615%20L770%2C635%20L745%2C735%20L665%2C735%20L645%2C630%20C540%2C620%20445%2C560%20420%2C460%20Z%27%20stroke%3D%27%23d4af37%27%20stroke-opacity%3D%270.18%27%20stroke-width%3D%272.2%27/%3E%0A%20%20%20%20%3C%21--%20Gyri%20/%20sulci%20folds%20--%3E%0A%20%20%20%20%3Cpath%20d%3D%27M485%2C345%20C530%2C305%20595%2C315%20625%2C360%20C655%2C315%20735%2C305%20780%2C350%20C825%2C310%20885%2C330%20905%2C385%27%20stroke%3D%27%2334d399%27%20stroke-opacity%3D%270.16%27%20stroke-width%3D%271.8%27/%3E%0A%20%20%20%20%3Cpath%20d%3D%27M470%2C445%20C525%2C415%20585%2C435%20615%2C480%20C660%2C435%20745%2C430%20795%2C475%20C840%2C435%20895%2C450%20915%2C500%27%20stroke%3D%27%23d4af37%27%20stroke-opacity%3D%270.15%27%20stroke-width%3D%271.6%27/%3E%0A%20%20%20%20%3Cpath%20d%3D%27M520%2C535%20C575%2C515%20630%2C530%20665%2C565%20C710%2C525%20775%2C525%20820%2C560%27%20stroke%3D%27%2334d399%27%20stroke-opacity%3D%270.14%27%20stroke-width%3D%271.5%27/%3E%0A%20%20%20%20%3C%21--%20Descending%20%26%20ascending%20neural%20tracts%20--%3E%0A%20%20%20%20%3Cpath%20d%3D%27M700%2C240%20C690%2C360%20695%2C520%20705%2C725%27%20stroke%3D%27%23d4af37%27%20stroke-opacity%3D%270.22%27%20stroke-width%3D%272%27%20stroke-dasharray%3D%274%206%27/%3E%0A%20%20%20%20%3Cpath%20d%3D%27M615%2C360%20C645%2C450%20675%2C560%20692%2C725%27%20stroke%3D%27%2334d399%27%20stroke-opacity%3D%270.16%27%20stroke-width%3D%271.4%27/%3E%0A%20%20%20%20%3Cpath%20d%3D%27M785%2C350%20C755%2C445%20725%2C555%20712%2C725%27%20stroke%3D%27%2334d399%27%20stroke-opacity%3D%270.16%27%20stroke-width%3D%271.4%27/%3E%0A%20%20%3C/g%3E%0A%20%20%3C%21--%20Synaptic%20nodes%20--%3E%0A%20%20%3Cg%20fill%3D%27%23d4af37%27%20fill-opacity%3D%270.32%27%3E%0A%20%20%20%20%3Ccircle%20cx%3D%27615%27%20cy%3D%27360%27%20r%3D%274%27/%3E%0A%20%20%20%20%3Ccircle%20cx%3D%27785%27%20cy%3D%27350%27%20r%3D%274%27/%3E%0A%20%20%20%20%3Ccircle%20cx%3D%27700%27%20cy%3D%27240%27%20r%3D%274.5%27/%3E%0A%20%20%20%20%3Ccircle%20cx%3D%27700%27%20cy%3D%27450%27%20r%3D%275%27/%3E%0A%20%20%20%20%3Ccircle%20cx%3D%27665%27%20cy%3D%27565%27%20r%3D%273.5%27/%3E%0A%20%20%20%20%3Ccircle%20cx%3D%27745%27%20cy%3D%27545%27%20r%3D%273.5%27/%3E%0A%20%20%3C/g%3E%0A%20%20%3Cg%20fill%3D%27%2334d399%27%20fill-opacity%3D%270.32%27%3E%0A%20%20%20%20%3Ccircle%20cx%3D%27485%27%20cy%3D%27345%27%20r%3D%273.5%27/%3E%0A%20%20%20%20%3Ccircle%20cx%3D%27905%27%20cy%3D%27385%27%20r%3D%273.5%27/%3E%0A%20%20%20%20%3Ccircle%20cx%3D%27520%27%20cy%3D%27535%27%20r%3D%273%27/%3E%0A%20%20%20%20%3Ccircle%20cx%3D%27820%27%20cy%3D%27560%27%20r%3D%273%27/%3E%0A%20%20%3C/g%3E%0A%3C/svg%3E");
+    --bg-dark: #070b12;
+    --card-bg: rgba(12, 18, 28, 0.84);
+    --card-border: rgba(197, 160, 89, 0.35);
+    --gold: #d4af37;
+    --gold-light: #f3d98b;
+    --scout-green: #1e4d3b;
+    --scout-emerald: #2ea376;
+    --crimson: #b91c1c;
+    --crimson-glow: rgba(220, 38, 38, 0.35);
+    --emerald-glow: rgba(16, 185, 129, 0.35);
+    --text-main: #f1f5f9;
+    --text-muted: #94a3b8;
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    font-family: 'Cairo', sans-serif;
+    background-color: var(--bg-dark);
+    color: var(--text-main);
+    min-height: 100vh;
+    overflow-x: hidden;
+    position: relative;
+    line-height: 1.75;
+  }
+
+  /* طبقة الخلفية الملحمية المستوحاة من هجوم العمالقة */
+  .aot-backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: -2;
+    background-image: 
+      radial-gradient(circle at 20% 20%, rgba(30, 77, 59, 0.45), transparent 55%),
+      radial-gradient(circle at 80% 80%, rgba(139, 26, 26, 0.38), transparent 55%),
+      linear-gradient(180deg, rgba(6, 10, 18, 0.72) 0%, rgba(8, 13, 22, 0.88) 100%),
+      var(--bg-image);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    filter: contrast(1.08) saturate(1.1);
+  }
+
+  /* رسم SVG فني مدمج لشعار أجنحة الحرية وظلال الأسوار والعمالقة لضمان فخامة بصرية حتى بدون إنترنت */
+  .aot-emblem-watermark {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 680px;
+    max-width: 92vw;
+    opacity: 0.08;
+    z-index: -1;
+    pointer-events: none;
+    filter: drop-shadow(0 0 30px rgba(212, 175, 55, 0.4));
+  }
+
+  /* جزيئات الجمر المتطايرة في الخلفية */
+  .embers {
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background-image: 
+      radial-gradient(2px 2px at 15% 25%, rgba(255, 160, 60, 0.6), transparent),
+      radial-gradient(2px 2px at 72% 18%, rgba(212, 175, 55, 0.5), transparent),
+      radial-gradient(3px 3px at 42% 75%, rgba(239, 68, 68, 0.45), transparent),
+      radial-gradient(2px 2px at 88% 62%, rgba(255, 200, 100, 0.5), transparent),
+      radial-gradient(2px 2px at 28% 88%, rgba(46, 163, 118, 0.45), transparent);
+    background-size: 550px 550px;
+    animation: driftEmbers 28s linear infinite;
+  }
+
+  @keyframes driftEmbers {
+    0% { background-position: 0 0, 0 0, 0 0, 0 0, 0 0; }
+    100% { background-position: 120px -550px, -90px -550px, 60px -550px, -110px -550px, 80px -550px; }
+  }
+
+  .container {
+    max-width: 920px;
+    margin: 0 auto;
+    padding: 24px 18px 60px;
+  }
+
+  /* الترويسة الفخمة */
+  header.aot-header {
+    background: linear-gradient(135deg, rgba(13, 21, 34, 0.92), rgba(20, 36, 32, 0.88));
+    border: 1px solid var(--card-border);
+    border-radius: 20px;
+    padding: 24px 28px;
+    margin-bottom: 22px;
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.65), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+    position: relative;
+    overflow: hidden;
+  }
+
+  header.aot-header::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    left: 0;
+    height: 3px;
+    background: linear-gradient(90deg, transparent, var(--gold), var(--scout-emerald), var(--gold), transparent);
+  }
+
+  .header-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+
+  .brand-area {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+
+  .wings-badge {
+    width: 58px;
+    height: 58px;
+    border-radius: 14px;
+    background: linear-gradient(145deg, #16382b, #0c1824);
+    border: 1.5px solid var(--gold);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 0 20px rgba(212, 175, 55, 0.25);
+    flex-shrink: 0;
+  }
+
+  .title-group h1 {
+    font-size: 1.55rem;
+    font-weight: 900;
+    color: #ffffff;
+    letter-spacing: -0.3px;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.6);
+  }
+
+  .title-group .subtitle {
+    font-size: 0.92rem;
+    color: var(--gold-light);
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  .en-tag {
+    font-family: 'Cinzel', serif;
+    font-size: 0.78rem;
+    letter-spacing: 1.5px;
+    color: var(--scout-emerald);
+    background: rgba(46, 163, 118, 0.14);
+    border: 1px solid rgba(46, 163, 118, 0.35);
+    padding: 2px 10px;
+    border-radius: 999px;
+  }
+
+  /* لوحة الإحصائيات والوقت */
+  .hud-stats {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+
+  .stat-pill {
+    background: rgba(7, 11, 18, 0.75);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 8px 14px;
+    border-radius: 12px;
+    text-align: center;
+    min-width: 82px;
+  }
+
+  .stat-pill .label {
+    display: block;
+    font-size: 0.72rem;
+    color: var(--text-muted);
+  }
+
+  .stat-pill .val {
+    font-size: 1.05rem;
+    font-weight: 800;
+    color: var(--gold-light);
+  }
+
+  .stat-pill.score-pill .val {
+    color: #34d399;
+  }
+
+  /* شريط التقدم */
+  .progress-wrapper {
+    margin-top: 18px;
+  }
+
+  .progress-meta {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.84rem;
+    color: var(--text-muted);
+    margin-bottom: 6px;
+    font-weight: 600;
+  }
+
+  .progress-track {
+    width: 100%;
+    height: 10px;
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 999px;
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.06);
+  }
+
+  .progress-fill {
+    height: 100%;
+    width: 2%;
+    background: linear-gradient(90deg, var(--scout-green), var(--scout-emerald), var(--gold));
+    border-radius: 999px;
+    transition: width 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+    box-shadow: 0 0 14px rgba(46, 163, 118, 0.6);
+  }
+
+  /* أزرار التحكم السريعة */
+  .toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 18px;
+    flex-wrap: wrap;
+  }
+
+  .tool-btn {
+    background: rgba(15, 23, 36, 0.85);
+    border: 1px solid rgba(212, 175, 55, 0.3);
+    color: var(--text-main);
+    padding: 8px 14px;
+    border-radius: 10px;
+    font-family: 'Cairo', sans-serif;
+    font-size: 0.85rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    backdrop-filter: blur(10px);
+  }
+
+  .tool-btn:hover {
+    border-color: var(--gold);
+    background: rgba(212, 175, 55, 0.14);
+    transform: translateY(-1px);
+  }
+
+  /* بطاقة السؤال الزجاجية */
+  .quiz-card {
+    background: var(--card-bg);
+    border: 1px solid var(--card-border);
+    border-radius: 22px;
+    padding: 30px 28px;
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.72);
+    animation: fadeSlide 0.35s ease;
+  }
+
+  @keyframes fadeSlide {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .q-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+
+  .q-number {
+    background: linear-gradient(135deg, rgba(212, 175, 55, 0.2), rgba(30, 77, 59, 0.35));
+    border: 1px solid var(--gold);
+    color: var(--gold-light);
+    padding: 4px 14px;
+    border-radius: 999px;
+    font-size: 0.88rem;
+    font-weight: 800;
+  }
+
+  .q-badge {
+    font-size: 0.8rem;
+    padding: 4px 12px;
+    border-radius: 8px;
+    font-weight: 700;
+  }
+
+  .badge-clinical {
+    background: rgba(220, 38, 38, 0.18);
+    border: 1px solid rgba(248, 113, 113, 0.4);
+    color: #fca5a5;
+  }
+
+  .badge-except {
+    background: rgba(217, 119, 6, 0.2);
+    border: 1px solid rgba(251, 191, 36, 0.4);
+    color: #fde68a;
+  }
+
+  .badge-deep {
+    background: rgba(16, 185, 129, 0.16);
+    border: 1px solid rgba(52, 211, 153, 0.35);
+    color: #6ee7b7;
+  }
+
+  .q-text {
+    font-size: 1.2rem;
+    font-weight: 800;
+    color: #ffffff;
+    margin-bottom: 24px;
+    line-height: 1.85;
+  }
+
+  /* خيارات الإجابة */
+  .options-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+  }
+
+  .option-btn {
+    width: 100%;
+    text-align: right;
+    background: rgba(17, 25, 39, 0.82);
+    border: 1.5px solid rgba(148, 163, 184, 0.22);
+    border-radius: 14px;
+    padding: 15px 18px;
+    color: var(--text-main);
+    font-family: 'Cairo', sans-serif;
+    font-size: 1.02rem;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    transition: all 0.22s ease;
+    position: relative;
+  }
+
+  .option-btn:hover:not(:disabled) {
+    border-color: var(--gold);
+    background: rgba(30, 44, 66, 0.92);
+    transform: translateX(-4px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+  }
+
+  .option-btn:disabled {
+    cursor: default;
+  }
+
+  .opt-letter {
+    width: 32px;
+    height: 32px;
+    border-radius: 9px;
+    background: rgba(255, 255, 255, 0.07);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 0.92rem;
+    color: var(--gold-light);
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+
+  .option-btn.correct {
+    background: rgba(6, 78, 59, 0.72) !important;
+    border-color: #10b981 !important;
+    box-shadow: 0 0 24px var(--emerald-glow);
+  }
+
+  .option-btn.correct .opt-letter {
+    background: #10b981;
+    color: #052e16;
+    border-color: #34d399;
+  }
+
+  .option-btn.wrong {
+    background: rgba(127, 29, 29, 0.72) !important;
+    border-color: #ef4444 !important;
+    box-shadow: 0 0 24px var(--crimson-glow);
+  }
+
+  .option-btn.wrong .opt-letter {
+    background: #ef4444;
+    color: #ffffff;
+    border-color: #fca5a5;
+  }
+
+  /* صندوق التفسير العلمي */
+  .explanation-box {
+    margin-top: 22px;
+    padding: 18px 20px;
+    border-radius: 14px;
+    background: linear-gradient(135deg, rgba(16, 33, 47, 0.92), rgba(15, 23, 42, 0.95));
+    border-right: 4px solid var(--gold);
+    border-top: 1px solid rgba(212, 175, 55, 0.25);
+    border-left: 1px solid rgba(212, 175, 55, 0.25);
+    border-bottom: 1px solid rgba(212, 175, 55, 0.25);
+    display: none;
+    animation: fadeSlide 0.3s ease;
+  }
+
+  .explanation-box.show {
+    display: block;
+  }
+
+  .exp-title {
+    font-weight: 800;
+    color: var(--gold-light);
+    font-size: 0.95rem;
+    margin-bottom: 6px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .exp-body {
+    font-size: 0.96rem;
+    color: #e2e8f0;
+  }
+
+  /* أزرار التنقل السفلية */
+  .nav-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 26px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    gap: 12px;
+  }
+
+  .nav-btn {
+    padding: 12px 24px;
+    border-radius: 12px;
+    font-family: 'Cairo', sans-serif;
+    font-size: 0.98rem;
+    font-weight: 800;
+    cursor: pointer;
+    border: none;
+    transition: all 0.22s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .btn-prev {
+    background: rgba(30, 41, 59, 0.9);
+    color: var(--text-main);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+  }
+
+  .btn-prev:hover:not(:disabled) {
+    background: rgba(51, 65, 85, 0.95);
+  }
+
+  .btn-prev:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+  }
+
+  .btn-next {
+    background: linear-gradient(135deg, var(--scout-green), #256f53);
+    color: #ffffff;
+    border: 1px solid var(--gold);
+    box-shadow: 0 6px 20px rgba(30, 77, 59, 0.5);
+  }
+
+  .btn-next:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 26px rgba(46, 163, 118, 0.55);
+  }
+
+  /* خريطة الأسئلة السريعة */
+  .q-map-panel {
+    display: none;
+    background: var(--card-bg);
+    border: 1px solid var(--card-border);
+    border-radius: 18px;
+    padding: 20px;
+    margin-bottom: 20px;
+    backdrop-filter: blur(16px);
+  }
+
+  .q-map-panel.open {
+    display: block;
+  }
+
+  .q-map-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(40px, 1fr));
+    gap: 8px;
+    margin-top: 12px;
+  }
+
+  .map-dot {
+    height: 38px;
+    border-radius: 9px;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    background: rgba(15, 23, 42, 0.85);
+    color: var(--text-main);
+    font-weight: 700;
+    font-size: 0.85rem;
+    cursor: pointer;
+    transition: 0.18s;
+  }
+
+  .map-dot.active {
+    border: 2px solid var(--gold);
+    transform: scale(1.06);
+  }
+
+  .map-dot.ans-correct {
+    background: rgba(16, 185, 129, 0.35);
+    border-color: #10b981;
+    color: #a7f3d0;
+  }
+
+  .map-dot.ans-wrong {
+    background: rgba(239, 68, 68, 0.35);
+    border-color: #ef4444;
+    color: #fecaca;
+  }
+
+  /* شاشة النتيجة النهائية */
+  .result-screen {
+    display: none;
+    background: var(--card-bg);
+    border: 1.5px solid var(--gold);
+    border-radius: 24px;
+    padding: 36px 28px;
+    text-align: center;
+    backdrop-filter: blur(20px);
+    box-shadow: 0 30px 70px rgba(0, 0, 0, 0.8);
+  }
+
+  .result-screen.show {
+    display: block;
+    animation: fadeSlide 0.4s ease;
+  }
+
+  .rank-title {
+    font-size: 1.8rem;
+    font-weight: 900;
+    color: var(--gold-light);
+    margin: 12px 0 8px;
+  }
+
+  .score-circle {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    margin: 20px auto;
+    border: 4px solid var(--gold);
+    background: radial-gradient(circle, rgba(30, 77, 59, 0.6), rgba(9, 14, 24, 0.95));
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 0 35px rgba(212, 175, 55, 0.35);
+  }
+
+  .score-circle .big-pct {
+    font-size: 2.3rem;
+    font-weight: 900;
+    color: #34d399;
+    line-height: 1.1;
+  }
+
+  .score-circle .sub-frac {
+    font-size: 0.95rem;
+    color: var(--text-muted);
+    font-weight: 700;
+  }
+
+  .result-actions {
+    display: flex;
+    justify-content: center;
+    gap: 14px;
+    margin-top: 26px;
+    flex-wrap: wrap;
+  }
+
+  /* نافذة تغيير الخلفية */
+  .bg-modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.78);
+    z-index: 50;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+  }
+
+  .bg-modal.open {
+    display: flex;
+  }
+
+  .bg-modal-card {
+    background: #0f172a;
+    border: 1px solid var(--gold);
+    border-radius: 18px;
+    padding: 24px;
+    max-width: 500px;
+    width: 100%;
+  }
+
+  .bg-modal-card input {
+    width: 100%;
+    padding: 10px 12px;
+    border-radius: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    background: #070b12;
+    color: #fff;
+    margin: 12px 0;
+    font-family: 'Cairo', sans-serif;
+  }
+
+  @media (max-width: 640px) {
+    .quiz-card { padding: 22px 18px; }
+    .q-text { font-size: 1.08rem; }
+    .title-group h1 { font-size: 1.25rem; }
+  }
+
+  /* شريط التحكم بالموسيقى الملحمية */
+  .music-bar {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: linear-gradient(135deg, rgba(16, 26, 42, 0.92), rgba(26, 18, 28, 0.92));
+    border: 1px solid rgba(212, 175, 55, 0.45);
+    border-radius: 14px;
+    padding: 10px 16px;
+    margin-bottom: 18px;
+    backdrop-filter: blur(12px);
+    flex-wrap: wrap;
+    justify-content: space-between;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+  }
+  .music-controls-left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .music-play-btn {
+    background: linear-gradient(135deg, #991b1b, #b91c1c);
+    color: #fff;
+    border: 1px solid var(--gold);
+    padding: 7px 16px;
+    border-radius: 10px;
+    font-family: 'Cairo', sans-serif;
+    font-weight: 800;
+    font-size: 0.88rem;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    transition: 0.2s;
+    box-shadow: 0 0 16px rgba(185, 28, 28, 0.4);
+  }
+  .music-play-btn.playing {
+    background: linear-gradient(135deg, #166534, #15803d);
+    box-shadow: 0 0 18px rgba(34, 197, 94, 0.45);
+  }
+  .music-play-btn:hover {
+    transform: translateY(-1px);
+  }
+  .vol-slider {
+    accent-color: var(--gold);
+    width: 90px;
+    cursor: pointer;
+  }
+  .equalizer {
+    display: inline-flex;
+    align-items: flex-end;
+    gap: 2px;
+    height: 14px;
+  }
+  .equalizer span {
+    width: 3px;
+    height: 4px;
+    background: var(--gold-light);
+    border-radius: 2px;
+    transition: height 0.2s;
+  }
+  .equalizer.active span {
+    animation: eqPulse 0.7s infinite ease-in-out alternate;
+  }
+  .equalizer.active span:nth-child(2) { animation-delay: 0.15s; }
+  .equalizer.active span:nth-child(3) { animation-delay: 0.3s; }
+  .equalizer.active span:nth-child(4) { animation-delay: 0.45s; }
+  @keyframes eqPulse {
+    0% { height: 4px; }
+    100% { height: 14px; }
+  }
+
+
+  /* تحسينات جمالية إضافية للواجهة التشريحية */
+  .quiz-card {
+    background: linear-gradient(160deg, rgba(13, 22, 36, 0.88), rgba(9, 15, 26, 0.92));
+    border: 1px solid rgba(212, 175, 55, 0.42);
+    box-shadow: 0 28px 65px rgba(0, 0, 0, 0.78), 0 0 0 1px rgba(52, 211, 153, 0.08), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  }
+  .option-btn {
+    background: linear-gradient(135deg, rgba(18, 28, 44, 0.88), rgba(12, 19, 32, 0.88));
+    border: 1.5px solid rgba(148, 163, 184, 0.24);
+  }
+  .option-btn:hover:not(:disabled) {
+    border-color: var(--gold);
+    background: linear-gradient(135deg, rgba(28, 44, 66, 0.95), rgba(20, 42, 38, 0.92));
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45), 0 0 14px rgba(212, 175, 55, 0.16);
+  }
+  @keyframes correctPulse {
+    0% { transform: scale(1); }
+    45% { transform: scale(1.015); }
+    100% { transform: scale(1); }
+  }
+  @keyframes wrongShake {
+    0%, 100% { transform: translateX(0); }
+    20% { transform: translateX(-6px); }
+    40% { transform: translateX(6px); }
+    60% { transform: translateX(-4px); }
+    80% { transform: translateX(4px); }
+  }
+  .option-btn.correct {
+    animation: correctPulse 0.38s ease;
+  }
+  .option-btn.wrong {
+    animation: wrongShake 0.38s ease;
+  }
+  .sfx-active {
+    border-color: #34d399 !important;
+    color: #6ee7b7 !important;
+  }
+
+</style>
+</head>
+<body>
+
+<div class="aot-backdrop" id="aotBackdrop"></div>
+<div class="embers"></div>
+
+<!-- شعار أجنحة الحرية الفني المدمج في الخلفية -->
+<svg class="aot-emblem-watermark" viewBox="0 0 200 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M100 12 L135 55 L118 195 L100 212 L82 195 L65 55 Z" fill="#d4af37" fill-opacity="0.35" stroke="#d4af37" stroke-width="2"/>
+  <path d="M96 35 C65 30, 22 52, 10 95 C32 88, 55 92, 74 108 C48 110, 25 125, 18 152 C42 142, 65 144, 82 158 L96 140 Z" fill="#34d399" fill-opacity="0.45" stroke="#ffffff" stroke-width="1.5"/>
+  <path d="M104 35 C135 30, 178 52, 190 95 C168 88, 145 92, 126 108 C152 110, 175 125, 182 152 C158 142, 135 144, 118 158 L104 140 Z" fill="#ffffff" fill-opacity="0.45" stroke="#d4af37" stroke-width="1.5"/>
+</svg>
+
+<div class="container">
+  <header class="aot-header">
+    <div class="header-top">
+      <div class="brand-area">
+        <div class="wings-badge" title="فيلق الاستطلاع الطبي">
+          <svg width="34" height="34" viewBox="0 0 200 220" fill="none">
+            <path d="M96 35 C65 30, 22 52, 10 95 C32 88, 55 92, 74 108 C48 110, 25 125, 18 152 C42 142, 65 144, 82 158 L96 140 Z" fill="#34d399"/>
+            <path d="M104 35 C135 30, 178 52, 190 95 C168 88, 145 92, 126 108 C152 110, 175 125, 182 152 C158 142, 135 144, 118 158 L104 140 Z" fill="#f8fafc"/>
+          </svg>
+        </div>
+        <div class="title-group">
+          <h1 style="font-family: 'Cinzel', 'Cairo', sans-serif; letter-spacing: 1px;">YASER ANATOMY 919 <span class="en-tag">PATHWAYS IN THE BRAIN</span></h1>
+          <div class="subtitle">
+            <span>التشريح العصبي 3 • جامعة حلب</span>
+            <span>|</span>
+            <span>50 سؤالاً امتحانيّاً متقدماً</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hud-stats">
+        <div class="stat-pill">
+          <span class="label">السؤال</span>
+          <span class="val" id="hudIndex">1 / 50</span>
+        </div>
+        <div class="stat-pill score-pill">
+          <span class="label">النقاط</span>
+          <span class="val" id="hudScore">0</span>
+        </div>
+        <div class="stat-pill">
+          <span class="label">الوقت</span>
+          <span class="val" id="hudTimer">00:00</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="progress-wrapper">
+      <div class="progress-meta">
+        <span id="progressText">تمت الإجابة على 0 من 50 سؤالاً</span>
+        <span id="accuracyText">الدقة: 0%</span>
+      </div>
+      <div class="progress-track">
+        <div class="progress-fill" id="progressFill"></div>
+      </div>
+    </div>
+  </header>
+
+  
+  <!-- شريط الموسيقى الملحمية -->
+  <div class="music-bar">
+    <div class="music-controls-left">
+      <button class="music-play-btn" id="musicToggleBtn" onclick="toggleEpicMusic()">
+        <span id="musicBtnIcon">▶️</span>
+        <span id="musicBtnLabel">تشغيل الموسيقى الملحمية</span>
+      </button>
+      <div class="equalizer" id="eqBars">
+        <span></span><span></span><span></span><span></span>
+      </div>
+      <span style="font-size:0.82rem; color:var(--gold-light); font-weight:700;" id="trackName">⚔️ لحن فيلق الاستطلاع (مدمج بدون إنترنت)</span>
+    </div>
+    <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
+      <label style="font-size:0.8rem; color:var(--text-muted);">🔊 الصوت:</label>
+      <input type="range" class="vol-slider" id="volSlider" min="0" max="1" step="0.05" value="0.45" oninput="changeMusicVolume(this.value)">
+      <label class="tool-btn" style="padding:6px 12px; font-size:0.8rem; margin:0;" title="اختر ملف MP3 من جهازك">
+        🎵 اختر MP3 من جهازك
+        <input type="file" id="customAudioFile" accept="audio/*" style="display:none;" onchange="loadCustomAudio(this)">
+      </label>
+    </div>
+  </div>
+  <audio id="customAudioPlayer" loop></audio>
+
+  <div class="toolbar">
+    <div style="display:flex; gap:8px; flex-wrap:wrap;">
+      <button class="tool-btn" onclick="toggleMap()" aria-label="1-50">🗺️</button>
+      <button class="tool-btn" onclick="openBgModal()" aria-label="Background">🖼️</button>
+    </div>
+    <div style="display:flex; gap:8px; flex-wrap:wrap;">
+      <button class="tool-btn sfx-active" id="sfxToggleBtn" onclick="toggleSfx()">🔔 المؤثرات الصوتية: مفعّلة</button>
+      <button class="tool-btn" onclick="finishQuiz()">🏁 إنهاء وعرض النتيجة</button>
+      <button class="tool-btn" onclick="restartQuiz()">🔄 إعادة الاختبار</button>
+    </div>
+  </div>
+
+  <div class="q-map-panel" id="qMapPanel">
+    <div style="display:flex; justify-content:space-between; align-items:center;">
+      <strong style="color:var(--gold-light);">الانتقال السريع بين الأسئلة:</strong>
+      <span style="font-size:0.8rem; color:var(--text-muted);">أخضر = صحيح | أحمر = خاطئ</span>
+    </div>
+    <div class="q-map-grid" id="qMapGrid"></div>
+  </div>
+
+  <main class="quiz-card" id="quizCard">
+    <div class="q-header">
+      <span class="q-number" id="qNumberBadge">السؤال 1 من 50</span>
+      <span class="q-badge" id="qTypeBadge">تحليل عصبي متقدم</span>
+    </div>
+
+    <div class="q-text" id="qText"></div>
+
+    <div class="options-grid" id="optionsGrid"></div>
+
+    <div class="explanation-box" id="explanationBox">
+      <div class="exp-title">⚔️ التفسير التشريحي والسريري:</div>
+      <div class="exp-body" id="explanationText"></div>
+    </div>
+
+    <div class="nav-footer">
+      <button class="nav-btn btn-prev" id="btnPrev" onclick="prevQuestion()">→ السؤال السابق</button>
+      <button class="nav-btn btn-next" id="btnNext" onclick="nextQuestion()">السؤال التالي ←</button>
+    </div>
+  </main>
+
+  <section class="result-screen" id="resultScreen">
+    <div class="en-tag" style="display:inline-block; margin-bottom:8px;">MISSION REPORT • تقرير فيلق الاستطلاع</div>
+    <h2 class="rank-title" id="rankTitle">قائد فيلق الاستطلاع</h2>
+    <p style="color:var(--text-muted); max-width:560px; margin:0 auto;" id="rankDesc"></p>
+
+    <div class="score-circle">
+      <span class="big-pct" id="finalPct">0%</span>
+      <span class="sub-frac" id="finalFrac">0 / 50</span>
+    </div>
+
+    <div style="display:flex; justify-content:center; gap:20px; flex-wrap:wrap; margin-top:14px;">
+      <div class="stat-pill"><span class="label">الإجابات الصحيحة</span><span class="val" style="color:#34d399;" id="resCorrect">0</span></div>
+      <div class="stat-pill"><span class="label">الإجابات الخاطئة</span><span class="val" style="color:#f87171;" id="resWrong">0</span></div>
+      <div class="stat-pill"><span class="label">الزمن المستغرق</span><span class="val" id="resTime">00:00</span></div>
+    </div>
+
+    <div class="result-actions">
+      <button class="nav-btn btn-next" onclick="reviewMistakes()">🔍 مراجعة الأسئلة الخاطئة</button>
+      <button class="nav-btn btn-prev" onclick="restartQuiz()">🔄 إعادة الاختبار من البداية</button>
+    </div>
+  </section>
+</div>
+
+<!-- نافذة تغيير الخلفية -->
+<div class="bg-modal" id="bgModal">
+  <div class="bg-modal-card">
+    <h3 style="color:var(--gold-light); margin-bottom:6px;">تخصيص خلفية Attack on Titan</h3>
+    <p style="font-size:0.88rem; color:var(--text-muted);">
+      يمكنك لصق رابط أي صورة خلفية لهجوم العمالقة من الإنترنت، أو اختيار صورة محفوظة مباشرة من جهازك:
+    </p>
+    <input type="text" id="bgUrlInput" placeholder="ألصق رابط الصورة هنا (https://...)">
+    <div style="margin: 8px 0;">
+      <label style="font-size:0.85rem; color:var(--gold-light); display:block; margin-bottom:4px;">أو اختر صورة من جهازك:</label>
+      <input type="file" id="bgFileInput" accept="image/*" style="padding:6px;">
+    </div>
+    <div style="display:flex; justify-content:flex-end; gap:10px; margin-top:14px;">
+      <button class="tool-btn" onclick="closeBgModal()">إلغاء</button>
+      <button class="nav-btn btn-next" style="padding:8px 18px;" onclick="applyCustomBg()">تطبيق الخلفية</button>
+    </div>
+  </div>
+</div>
+
+<script>
+const QUESTIONS = [{"q": "أيٌّ من العبارات التالية صحيحة فيما يتعلق بمسار الطريق الشمي (Olfactory Pathway) وارتساماته القشرية؟", "options": ["يُعد النظام الحسي الوحيد الذي يتمشبك في النواة البطنية الخلفية للمهاد قبل وصوله إلى القشرة المخية", "تتلقى القشرة الجبهية الحجاجية (Orbitofrontal cortex) الألياف مباشرةً من السطر الشمي الوحشي لتحقيق الإدراك الواعي للرائحة", "تُسقط القشرة الشمية الأولية (الباحة 34) أليافها إلى النواة الظهرية الإنسية للمهاد عبر اللوزة، ومنها إلى القشرة الجبهية الحجاجية", "تتكون القشرة الشمية الأولية من القشرة الأنفية الداخلية (الباحة 28) والقشرة حول اللوزية حصراً"], "correct": 2, "explanation": "الطريق الشمي هو النظام الحسي الوحيد الذي لا يتمشبك في المهاد قبل وصوله للقشرة؛ بل تُسقط القشرة الشمية الأولية (أمام الكمثرية وحول اللوزية - الباحة 34) أليافها إلى النواة الظهرية الإنسية للمهاد عبر اللوزة، ثم إلى القشرة الجبهية الحجاجية للإدراك الواعي."}, {"q": "كل ما يلي صحيح حول الخلايا المستقبلة الشمية والبصلة الشمية (Olfactory Bulb) ما عدا:", "options": ["الخلايا المستقبلة الشمية عصبونات ثنائية القطب عديمة النخاعين قادرة على التجدد طوال الحياة ويبلغ عددها 25 مليون خلية في كل جانب", "تمثل الخلايا التاجية (Mitral cells) والملتفة (Tufted cells) عصبونات المرتبة الثانية في السبيل الشمي", "تتشابك محاوير العصب الشمي مع الخلايا التاجية والملتفة داخل الكبيبات الشمية (Olfactory glomeruli)", "تُشكل الخلايا الحبيبية (Granular cells) والخلايا حول الكبيبية عصبونات المرتبة الثالثة التي تصدر ألياف السطر الشمي الوحشي"], "correct": 3, "explanation": "الخلايا التاجية (Mitral) والملتفة (Tufted) هي عصبونات المرتبة الثانية وهي التي تُسقط أليافها عبر السبيل والسطر الشمي الوحشي، أما الخلايا الحبيبية فهي عصبونات بينية مثبطة للخلايا التاجية والملتفة."}, {"q": "حالة سريرية: راجع مريضٌ عيادة العصبية يشكو من فقدان حاسة الشم (Anosmia) في الجانب الأيمن، وبفحص قعر العين تبيّن وجود ضمور في القرص البصري (Optic atrophy) الأيمن مع وذمة حليمة العصب البصري (Papilledema) في العين اليسرى. ما التشخيص والتوضع التشريحي الأدق؟", "options": ["كسر في الصفيحة المصفوية للعظم الغربالي مترافق مع ثر السائل الدماغي الشوكي الأنفي (CSF rhinorrhea)", "متلازمة فوستر كينيدي (Foster Kennedy syndrome) الناتجة عن ورم سحائي في التلم الشمي الأيمن", "ورم غدي نخامي يضغط على مركز التصالب البصري ويمتد نحو الفص الصدغي الأيمن", "آفة تخريبية في معقف التلفيف جانب الحصين (Uncus) الأيسر"], "correct": 1, "explanation": "متلازمة فوستر كينيدي تنتج عن ورم سحائي في التلم الشمي يضغط مباشرة على السبيل الشمي والعصب البصري الموافق (فقد شم + ضمور قرص بصري موافق) ويرفع الضغط داخل القحف مسبباً وذمة حليمة في الجهة المقابلة."}, {"q": "أيٌّ من البنى التالية مسؤولة بشكل مباشر عن ربط السبيل الشمي الأيمن بالسبيل الشمي الأيسر، وأيٌّ منها تتوسط الذاكرة الشمية على الترتيب؟", "options": ["الصوار الأمامي (Anterior commissure) عبر السطر الشمي الإنسي — القشرة الأنفية الداخلية (الباحة 28) نحو التشكيل الحصيني", "الصوار الخلفي عبر السطر الشمي الوحشي — النواة الظهرية الإنسية للمهاد", "المادة المثقبة الأمامية — القشرة أمام الكمثرية (Prepiriform cortex)", "الصوار الأمامي — النواة الشمية الأمامية نحو القشرة الجبهية الحجاجية"], "correct": 0, "explanation": "يتصل السطر الشمي الإنسي بالسطر الشمي الإنسي المقابل عبر الصوار الأمامي، بينما تتحقق الذاكرة الشمية بإسقاط القشرة الشمية الأولية أليافاً عبر القشرة الأنفية الداخلية (الباحة 28) إلى التشكيل الحصيني."}, {"q": "كل ما يلي صحيح فيما يخص تشريح وتروية القرص البصري (Optic disk) والنقرة المركزية (Fovea centralis) ما عدا:", "options": ["يتوضع القرص البصري إنسي البقعة الصفراء على بُعد 5.3 ملم من النقرة المركزية باتجاه الأنف", "يحوي القرص البصري أليافاً مغمدة بالنخاعين من طبقة الخلايا العقدية، ويخلو من العصي والمخاريط", "تتوضع النقرة المركزية في مركز البقعة الصفراء، وتخلو من الأوعية الدموية (Avascular) وتتغذى بالانتشار من المشيماء الشعيرية", "يدخل الشريان الشبكي المركزي (الفرع النهائي للشريان العيني) القرص البصري وينشعب إلى فرعين علويين وفرعين سفليين"], "correct": 1, "explanation": "يحوي القرص البصري أليافاً *غير مغمدة بالنخاعين* من طبقة الخلايا العقدية في الشبكية (تتغمد بالنخاعين بعد عبورها الصفيحة المصفوية للصلبة)، ويدعى البقعة العمياء لخلوه من العصي والمخاريط."}, {"q": "أيٌّ من العبارات التالية تصف بدقة خصائص خلايا الشبكية وطبقاتها؟", "options": ["تمتد خلايا مولر (Müller cells) الدبقية من الطبقة المصطبغة حتى الغشاء المحدد الداخلي، وتستخدم الغلوتامات كناقل عصبي", "تحوي المخاريط (7 ملايين) صباغ الرودوبسين، بينما تحوي العصي (100 مليون) صباغ اليودوبسين", "تستخدم المستقبلات الضوئية، والعصبونات ثنائية القطب، والخلايا العقدية جميعُها الغلوتامات (Glutamate) كناقل عصبي", "تُشكّل الخلايا الأفقية (Horizontal) وعديمة المحوار (Amacrine) عصبونات المرتبة الثانية التي تنقل الإشارة إلى الخلايا العقدية"], "correct": 2, "explanation": "المستقبلات الضوئية (عصبون أول)، والعصبونات ثنائية القطب (عصبون ثانٍ)، والخلايا العقدية (عصبون ثالث) تستخدم جميعها الغلوتامات كناقل عصبي. أما خلايا مولر فتمتد بين الطبقتين المحددتين الداخلية والخارجية."}, {"q": "وفقاً للتنظيم التوضعي الشبكي (Retinotopic organization) في القشرة البصرية الأولية (الباحة 17)، أيٌّ من المطابقات التالية صحيحة تماماً؟", "options": ["الباحة البقعية (Macular area) ← المنطقة الأمامية من القشرة البصرية وتُروّى بالشريان المخي الخلفي حصراً", "الهلالان الجانبيان (المنطقة أحادية العين) ← الثلث الخلفي من القشرة البصرية وتُروّى بالشريان المخي المتوسط", "المنطقة جانب البقعية (Paramacular area) ← المنطقة الوسطى من القشرة البصرية أمام منطقة التمثيل البقعي", "ربعا الشبكية العلويان ← أسفل التلم المهمازي في التلفيف اللساني ويريان الحقل البصري العلوي"], "correct": 2, "explanation": "الباحة البقعية ترتسم على الثلث الخلفي للقشرة، والمنطقة جانب البقعية ترتسم على المنطقة الوسطى أمام البقعية، بينما ترتسم المنطقة أحادية العين (الهلالان الجانبيان) على المنطقة الأمامية من القشرة البصرية."}, {"q": "فيما يخص ترتيب الألياف في الجسم الركبي الوحشي (Lateral Geniculate Body - LGB)، أيٌّ من العبارات التالية صحيحة؟", "options": ["تنتهي ألياف نصف الشبكية الصدغية الموافقة في الطبقات 1 و 4 و 6، بينما تنتهي ألياف نصف الشبكية الأنفية المقابلة في الطبقات 2 و 3 و 5", "تنتهي ألياف نصف الشبكية الصدغية الموافقة في الطبقات 2 و 3 و 5، بينما تنتهي ألياف نصف الشبكية الأنفية المقابلة في الطبقات 1 و 4 و 6", "تتمشبك فيه جميع الألياف الصادرة عن الخلايا العقدية بما فيها الألياف المسؤولة عن منعكس الحدقة الضوئي", "يتلقى ترويته الدموية بشكل حصري من الشريان المهمازي فرع الشريان المخي الخلفي"], "correct": 1, "explanation": "تنتهي ألياف نصف الشبكية الصدغية من الجانب الموافق في الطبقات (2, 3, 5)، وألياف نصف الشبكية الأنفية من الجانب المقابل في الطبقات (1, 4, 6). كما أن ألياف منعكس الحدقة تمر عبره دون تشابك."}, {"q": "حالة سريرية: مريض لديه استئصال جراحي لجزء من الفص الصدغي الأيمن لعلاج صرع معند. عند فحص الساحة البصرية بعد الجراحة، ما العجز البصري النوعي المتوقع حدوثه لديه؟", "options": ["عمى ربعي علوي أيمن مماثل (Right upper homonymous quadrantanopia)", "عمى ربعي علوي أيسر مماثل (Left upper homonymous quadrantanopia) بسبب أذية عروة ماير اليمنى", "عمى ربعي سفلي أيسر مماثل (Left lower homonymous quadrantanopia) بسبب أذية عروة بوم اليمنى", "عمى شقي صدغي مزدوج (Bitemporal hemianopia)"], "correct": 1, "explanation": "عروة ماير (Meyer's loop) تلتف إلى الأمام داخل الفص الصدغي حاملةً ألياف ربعي الشبكية السفليين (اللذين يريان الحقل البصري العلوي المقابل). أذيتها في الجانب الأيمن تسبب عمى ربعياً علوياً أيسر مماثلاً."}, {"q": "حالة سريرية: مريض مسنّ مصاب بتصلب عصيدي وتكلس شديد ثنائي الجانب في الشريانين السباتيين الداخليين بالقرب من التصالب البصري. ما نمط أذية الساحة البصرية المتوقع لديه؟", "options": ["عمى شقي صدغي مزدوج (Bitemporal hemianopia) نتيجة انضغاط مركز التصالب", "عمى شقي أنفي مزدوج (Binasal hemianopia) نتيجة الانضغاط الوحشي ثنائي الجانب على ألياف الشبكية الصدغية", "عمى شقي مماثل أيسر مع استبقاء بقعي (Macular sparing)", "رؤية أنبوبية (Tunnel vision) بسبب انضغاط الألياف المحيطية في النفق البصري"], "correct": 1, "explanation": "يسبب الانضغاط الوحشي ثنائي الجانب للتصالب البصري (بسبب تكلس الشريان السباتي الداخلي) أذية الألياف غير المتصالبة القادمة من نصفي الشبكية الصدغية، مما يؤدي إلى العمى الشقي الأنفي (Binasal hemianopia)."}, {"q": "كل ما يلي صحيح حول أذيات الساحة البصرية وترويتها ما عدا:", "options": ["يسبب التخريب ثنائي الجانب لكلا الوتدين (Cuneus) العمى الشقي الأفقي السفلي (Lower altitudinal hemianopia)", "يحدث الاستبقاء البقعي عند انسداد الشريان المخي الخلفي بفضل التروية المزدوجة للثلث الخلفي من القشرة البصرية من الشريان المخي المتوسط", "يسبب التهاب العصب البصري المحصور في النفق البصري انضغاط الألياف المركزية وفقدان الرؤية المركزية مع بقاء المحيطية", "يسبب التخريب ثنائي الجانب للتلفيف اللساني (Lingual gyrus) العمى الشقي الأفقي العلوي (Upper altitudinal hemianopia)"], "correct": 2, "explanation": "التهاب العصب البصري المحصور في النفق البصري يؤدي لتضخمه وانضغاط الألياف *المحيطية* فتصبح الرؤية في المحيط غير واضحة وتبقى الرؤية المركزية سليمة، وتُدعى هذه الحالة بالرؤية الأنبوبية (Circumferential blindness)."}, {"q": "في مسار التشعع البصري (Optic radiation / Geniculocalcarine tract)، أين تمر أليافه بالتحديد في المحفظة الداخلية، وما الشرايين التي ترويه؟", "options": ["في الجزء تحت العدسي (Sublenticular) للمحفظة الداخلية، ويُروى بالشريان المخي الأمامي والمهمازي", "في الجزء خلف العدسي (Retrolenticular) للمحفظة الداخلية، ويُروى بفروع من الشريان المشيمي الأمامي والشريان المهمازي", "في الركبة (Genu) للمحفظة الداخلية، ويُروى بالشريان الموصل الخلفي والسباتي الداخلي", "في الساق الأمامية للمحفظة الداخلية، ويُروى بالشريان المخي الأوسط حصراً"], "correct": 1, "explanation": "يمر السبيل الركبي المهمازي (الشع البصري) في الجزء خلف العدسي (Retrolenticular part) من المحفظة الداخلية، ويتروى بفروع من الشريان المشيمي الأمامي (فرع المخي الأوسط) والشريان المهمازي (فرع المخي الخلفي)."}, {"q": "حالة سريرية: عند فحص منعكس الحدقة الضوئي لمريض، سُلّط الضوء على العين اليمنى فلم تتضيق أيٌّ من الحدقتين (لا اليمنى ولا اليسرى)، وعند تسليط الضوء على العين اليسرى تضيقت كلتا الحدقتين بشكل طبيعي. أين تقع الآفة؟", "options": ["في العصب محرك العين (CN III) الأيمن", "في العصب البصري (CN II) الأيمن", "في النواة أمام السقفية (Pretectal nucleus) اليسرى", "في العقدة الهدبية (Ciliary ganglion) اليمنى"], "correct": 1, "explanation": "غياب المنعكسين المباشر والتوافقي عند تنبيه العين اليمنى يدل على خلل في الطرف الوارد الأيمن (العصب البصري الأيمن)، بينما تقبض الحدقتين معاً عند تنبيه العين اليسرى يثبت سلامة العصب محرك العين في كلا الجانبين."}, {"q": "حالة سريرية: مريض آخر عند تسليط الضوء على عينه اليمنى تضيقت الحدقة اليسرى فقط، وعند تسليط الضوء على عينه اليسرى تضيقت الحدقة اليسرى فقط. ما التفسير التشريحي الدقيق؟", "options": ["أذية في العصب البصري الأيمن مع سلامة العصب محرك العين الأيمن", "سلامة العصب البصري الأيمن، وأذية في العصب محرك العين (CN III) الأيمن", "أذية في الصوار الخلفي (Posterior commissure) تمنع عبور الإشارة للجانب الأيمن", "أذية في العصب البصري الأيسر والعصب محرك العين الأيمن معاً"], "correct": 1, "explanation": "استجابة الحدقة اليسرى (المنعكس التوافقي) عند تنبيه العين اليمنى تؤكد أن العصب البصري الأيمن سليم، ولكن عدم استجابة الحدقة اليمنى في الحالتين يدل على أذية الطرف الصادر الأيمن (العصب محرك العين الأيمن)."}, {"q": "كل ما يلي صحيح فيما يتعلق بطريق منعكس الحدقة الضوئي وترويته ومكوناته ما عدا:", "options": ["تتوضع الألياف نظيرة الودية في محيط العصب محرك العين (CN III)، لذا فإن غياب منعكس الحدقة هو أولى علامات انضغاطه", "تُسقط النواة أمام السقفية أليافاً متصالبة عبر الصوار الخلفي وأليافاً غير متصالبة إلى نواتي إدنغر-فستفال في الجانبين", "تتمشبك ألياف الخلايا العقدية المسؤولة عن منعكس الحدقة في الجسم الركبي الوحشي قبل وصولها إلى النواة أمام السقفية", "تُشكل الألياف نظيرة الودية بعد العقدية الصادرة عن العقدة الهدبية العصبون الرابع الذي يعصب العضلة مصرة الحدقة"], "correct": 2, "explanation": "تمر الألياف المسؤولة عن منعكس الحدقة عبر الجسم الركبي الوحشي *دون تشابك* لتصل عبر ذراع الأكيمة العلوية إلى النواة أمام السقفية."}, {"q": "في الطريق الودي الموسع للحدقة (Pupillary Dilation Pathway)، أيٌّ من العبارات التالية صحيحة؟", "options": ["تتمشبك الألياف الودية قبل العقدية الصادرة عن الوطاء مباشرةً في العقدة الرقبية العلوية", "يقع المركز الهدبي الشوكي (Ciliospinal center) في العمود المتوسط الوحشي للنخاع الشوكي الرقبي (C1-C4)", "تمر الألياف الودية بعد العقدية عبر العقدة الهدبية دون أن تتمشبك فيها، ثم تعبر الجيب الكهفي والشق الحجاجي العلوي", "تُسبب أذية الطريق الودي إطراقاً شديداً وتاماً نتيجة شلل العضلة رافعة الجفن العلوي"], "correct": 2, "explanation": "الألياف الودية بعد العقدية تأتي من العقدة الرقبية العلوية عبر الضفيرة السباتية، وتمر بالعقدة الهدبية *دون تشابك*، ثم عبر الجيب الكهفي والشق الحجاجي العلوي لتعصب موسعة الحدقة وعضلة مولر الجفنية (وتسبب أذيتها إطراقاً جزئياً بسيطاً)."}, {"q": "في منعكس المطابقة والتقارب (Convergence-Accommodation Reaction)، أيٌّ من البنى التالية تتوضع بين نواتي إدنغر-فستفال اليمنى واليسرى وبين القسم الإنسي لنواة العصب الثالث، وتتلقى مدخلاتها من المنطقة أمام السقفية؟", "options": ["النواة الخلالية لكاجال (Interstitial nucleus of Cajal)", "نواة برليا (Nucleus of Perlia)", "التشكل الشبكي الجسري مجاور الناصف (PPRF)", "النواة أمام السقفية الوحشية"], "correct": 1, "explanation": "نواة برليا (النواة المقاربة) تتوضع بين نواتي إدنغر-فستفال وبين النوى الجزئية للمستقيمة الإنسية لـ CN III، وتتلقى أليافاً من المنطقة أمام السقفية لتنسيق تقارب العينين وتضيق الحدقة وتكور العدسة."}, {"q": "كل ما يلي صحيح حول المنعكس القرني (Corneal reflex) ما عدا:", "options": ["ينتقل الطرف الوارد من القرنية عبر العصب العيني (V1) لمثلث التوائم إلى النواة الحسية الرئيسية لمثلث التوائم", "تتطلب سلامة المنعكس سلامة الحزمة الطولانية الإنسية (MLF) التي تربط النواة الحسية لمثلث التوائم بالنواة الحركية للوجهي", "ينفذ الطرف الصادر عبر العصب الوجهي (CN VII) لتقليص العضلة الدويرية العينية (Orbicularis oculi)", "يؤدي لمس القرنية اليمنى في الحالة الطبيعية إلى إغلاق العين اليمنى فقط دون اليسرى لعدم وجود ألياف متصالية"], "correct": 3, "explanation": "يوجد في جذع الدماغ ألياف متصالية للمنعكس القرني (Decussating corneal reflex fibers) تمر عبر MLF إلى النواة الحركية للوجهي في الجانب المقابل أيضاً، مما يؤدي لإغلاق العينين معاً."}, {"q": "حالة سريرية: مريض أُصيب باحتشاء في التلفيف الجبهي المتوسط الأيمن (الباحة 8 - Frontal Eye Field). إلى أي جهة ستنحرف عيناه بشكل عابر، وما نوع حركات العين التي يتواسطها هذا المركز؟", "options": ["انحراف مقترن نحو اليسار (الجهة المقابلة)، وهو مسؤول عن حركات تتبع الجسم المتحرك البطيئة غير الإرادية", "انحراف مقترن نحو اليمين (الجهة الموافقة للأذية)، وهو مسؤول عن حركات العين الإرادية السريعة والرمشية والباحثة", "شلل تام في تحريك العينين نحو الأعلى والأسفل مع فقدان القدرة على المطابقة", "انحراف العين اليمنى نحو الأسفل والوحشي مع توسع حدقي ثابت"], "correct": 1, "explanation": "تنبيه باحة العين الجبهية (الباحة 8) يسبب انحراف العينين للجهة المقابلة، أما *أذيتها* فتسبب انحرافاً مقترناً عابراً للعينين نحو *الجهة الموافقة* للأذية. وهي مسؤولة عن الحركات الإرادية السريعة والباحثة."}, {"q": "حالة سريرية: شابة مصابة بالتصلب المتعدد (Multiple Sclerosis) تراجع بشكوى ازدواج رؤية عند النظر أفقياً إلى اليسار. بالفحص السريري: عند محاولة التحديق نحو اليسار، تفشل العين اليمنى في التقريب (Adduction)، وتُظهر العين اليسرى المبعدة رأرأة أفقية أحادية، بينما يبقى تقارب العينين (Convergence) طبيعياً تماماً. أين تقع الآفة؟", "options": ["في نواة العصب المبعد (CN VI) اليسرى", "في الحزمة الطولانية الإنسية (MLF) اليمنى بين نواة المبعد ونواة محرك العين", "في الحزمة الطولانية الإنسية (MLF) اليسرى", "في الجذر الحركي للعصب محرك العين (CN III) الأيمن"], "correct": 1, "explanation": "عند النظر نحو اليسار، ينشط PPRF الأيسر ونواة المبعد اليسرى فتتباعد العين اليسرى، وتُرسل إشارة عبر الحزمة الطولانية الإنسية (MLF) *اليمنى* إلى نواة المستقيمة الإنسية اليمنى. أذية MLF اليمنى تمنع تقريب العين اليمنى مع بقاء التقارب سليماً (متلازمة MLF أو شلل العين بين النوى)."}, {"q": "حالة سريرية: مريض تعرض لرض رأس شديد أدى إلى ورم دموي فوق الجافية (Epidural hematoma) في الجانب الأيمن، فتطور لديه فتق معقفي عبر الخيمة (Uncal herniation) يضغط على الساق المخية المقابلة. أيٌّ من الموجودات السريرية التالية يفسر التموضع التشريحي بدقة؟", "options": ["حدقة يسرى متوسعة وثابتة + خزل شقي أيسر + عمى شقي مماثل أيمن", "حدقة يمنى متوسعة وثابتة (مع عين بوضعية تبعيد للأسفل والوحشي) + خزل شقي أيمن (موافق) + عمى شقي مماثل أيسر", "حدقة يمنى متقبضة + خزل شقي أيسر + عمى شقي صدغي مزدوج", "حدقة يسرى متوسعة + خزل شقي أيمن + عمى شقي مماثل أيسر"], "correct": 1, "explanation": "انفتاق المعقف الأيمن يضغط مباشرة على CN III الأيمن والشريان المخي الخلفي الأيمن (حدقة يمنى متوسعة وعين للأسفل والوحشي + عمى شقي مماثل أيسر)، ويدفع جذع الدماغ ليضغط الساق المخية المقابلة (اليسرى) مسبباً خزلاً شقياً في الجانب *الموافق* (الأيمن) - ظاهرة ثلمة كيرنوهان."}, {"q": "كل ما يلي صحيح حول وذمة حليمة العصب البصري (Papilledema / Choked disk) ما عدا:", "options": ["تحدث بسبب احتقان غير التهابي في القرص البصري ناتج عن ارتفاع التوتر داخل القحف", "تترافق في مراحلها الباكرة مع فقدان حاد وشديد في دقة الرؤية المركزية وعمى شقي مماثل", "تنتج عن انضغاط السائل الدماغي الشوكي حول العصب البصري المحاط بالسحايا والحيز تحت العنكبوتي", "تُعد جزءاً من الثلاثي الأساسي لارتفاع التوتر داخل القحف عند الكبار مع الصداع المعند والإقياء والغثيان"], "correct": 1, "explanation": "في وذمة حليمة العصب البصري، لا تتغير دقة الرؤية عادةً ولا تحدث أذيات في الباحة البصرية (على عكس التهاب العصب البصري)."}, {"q": "بالمقارنة بين أنواع الإطراق (Ptosis) الثلاثة الواردة في المقرر، أيٌّ من العبارات التالية خاطئة؟", "options": ["الإطراق المحرك للعين (Oculomotor ptosis) ينجم عن شلل العضلة رافعة الجفن العلوي ويكون شديداً", "الإطراق الودي (Sympathetic ptosis) ينجم عن شلل العضلة الرصغية العلوية (عضلة مولر) ويكون بسيطاً للغاية", "إطراق الوهن العضلي (Myasthenic ptosis) يكون عادةً أحادي الجانب ومتناظراً ويتحسن بزيادة التعب العضلي", "قد يتطور إطراق الوهن العضلي مباشرة بعد حقن مثبط الكولينيستيراز في بعض الحالات، ويزداد بزيادة التعب"], "correct": 2, "explanation": "إطراق الوهن العضلي الوبيل (Myasthenia gravis) يكون عادةً *ثنائي الجانب وغير متناظر*، ويزداد سوءاً بزيادة التعب."}, {"q": "أيٌّ من القيم الفيزيولوجية والتشريحية التالية المتعلقة بالجهاز السمعي صحيحة تماماً؟", "options": ["يرصد الجهاز السمعي تواترات من 300 إلى 3000 Hz، ويقع مجال المحادثة الطبيعي بين 20 و 20,000 Hz", "تُخمد العضلة الموترة الطبلية (المعصبة بـ CN VII) والعضلة الركابية (المعصبة بـ CN V) الأصوات العالية ذات الترددات المرتفعة (> 4000 Hz)", "يؤدي الجهاز السمعي دوره في مجال شدة يصل حتى 120 ديسبل، ويمكنه تمييز تغيرات الشدة بين 1 و 2 ديسبل", "تتلقى الأذن الوسطى تعصيبها الحسي من العصب القحفي السابع (VII) عبر عصب حبل الطبل"], "correct": 2, "explanation": "يرصد الجهاز السمعي من 20 إلى 20,000 Hz (والمحادثة 300-3000 Hz)، وتُخمد الموترة الطبلية (CN V) والركابية (CN VII) الأصوات العالية ذات الترددات *المنخفضة* (< 1000 Hz)، وتتلقى الأذن الوسطى تعصيبها الحسي من اللساني البلعومي (CN IX)."}, {"q": "كل ما يلي صحيح حول المحطات النووية للطريق السمعي في جذع الدماغ ما عدا:", "options": ["يؤدي تخريب النوى القوقعية في أحد الجانبين إلى صمم وحيد الجانب في الأذن الموافقة", "تُسقط النواة القوقعية الأمامية (البطنية) أليافها إلى الجسم شبه المنحرف الذي يصدر للفتيل الوحشي المقابل، وإلى النوى الزيتونية العلوية بشكل ثنائي الجانب", "تقع النواة الزيتونية العلوية في البصلة السيسائية وحشي الهرم ولها دور أساسي في تحديد مصدر الصوت", "تنشأ من النواة الزيتونية العلوية الحزمة الزيتونية القوقعية الصادرة التي تثبط الخلايا المشعرة في عضو كورتي كآلية حماية كابحة"], "correct": 2, "explanation": "تقع النواة الزيتونية العلوية في *الجسر* في مستوى النواة المحركة للعصب الوجهي (أكيمة الوجهي)، أما النواة الزيتونية *السفلية* فهي التي تتوضع في البصلة وحشي الهرم."}, {"q": "أين يمر التشعع السمعي (Auditory radiation) في المحفظة الداخلية، وإلى أي باحة قشرية ينتهي؟", "options": ["يمر في الجزء خلف العدسي (Retrolenticular) وينتهي في الباحة 22 من التلفيف الصدغي العلوي", "يمر في القسم تحت العدسي (Sublenticular) وينتهي في التلفيف الصدغي المستعرض لهيشل (الباحتان 41 و 42)", "يمر في الساق الخلفية للمحفظة الداخلية وينتهي في التلفيف الصدغي السفلي (الباحة 37)", "يمر في القسم تحت العدسي وينتهي في الوصاد الجداري (الباحة 43)"], "correct": 1, "explanation": "يمر التشعع السمعي في القسم تحت العدسي (Sublenticular part) من المحفظة الداخلية (لأنه أقرب للفص الصدغي) وينتهي في القشرة السمعية الأولية: التلفيف الصدغي المستعرض لهيشل (الباحتان 41 و 42)."}, {"q": "أيٌّ من الوصلات التالية مسؤولة بشكل مباشر عن المنعكسات السمعية البصرية (مثل التفات الرأس والعينين نحو مصدر صوت مفاجئ)؟", "options": ["ألياف صادرة من الجسم الركبي الإنسي إلى اللوزة", "ألياف صادرة من نواة الأكيمة السفلية (Inferior colliculus) إلى الأكيمة العلوية (Superior colliculus)", "ألياف صادرة من النواة الزيتونية العلوية إلى الحزمة الطولانية الإنسية (MLF)", "ألياف صادرة من النواة القوقعية الخلفية إلى الجسم شبه المنحرف"], "correct": 1, "explanation": "تُسقط نواة الأكيمة السفلية (التمشبك الثالث في الطريق السمعي) بعض أليافها إلى الأكيمة العلوية لتتواسط المنعكسات السمعية البصرية."}, {"q": "حالة سريرية: مريض يشكو من نقص سمع في الأذن اليمنى. عند إجراء اختبار ويبر (Weber test) بوضع الشوكة الرنانة على قمة الرأس، أفاد المريض أنه يسمع الصوت أعلى بوضوح في الأذن اليمنى (المريضة). وعند إجراء اختبار رين (Rinne test) على الأذن اليمنى، لم يسمع المريض الاهتزازات في الهواء بعد زوال التوصيل العظمي. ما التشخيص وما السبب المحتمل؟", "options": ["صمم حسي عصبي أيمن ناتج عن ورم العصب السمعي (Acoustic neuroma) في الزاوية الجسرية المخيخية", "صمم توصيلي أيمن ناتج عن انسداد الصماخ السمعي الخارجي بالسدادة الصملاخية أو تصلب عظيمات الأذن الوسطى", "صمم حسي عصبي أيسر ناتج عن التسمم بالستربتوميسين", "نقص سمع شيخي (Presbycusis) يصيب اللفة القاعدية للقوقعة"], "correct": 1, "explanation": "في الصمم التوصيلي أحادي الجانب، ينحاز صوت الشوكة في اختبار ويبر نحو الأذن *المريضة*، ويكون اختبار رين سلبياً في الأذن المريضة (التوصيل العظمي أطول من الهوائي فلا يسمعها في الهواء بعد زواله من الخشاء)."}, {"q": "حالة سريرية: مريض يعاني من طنين مستمر ونقص سمع في الأذن اليسرى. أظهر اختبار ويبر انحياز الصوت نحو الأذن اليمنى (السليمة)، وأظهر اختبار رين في الأذن اليسرى سماع الاهتزازات في الهواء بعد غياب التوصيل العظمي (رين إيجابي). أيٌّ من الأسباب التالية يُستبعد كمسبب لحالته؟", "options": ["ورم العصب السمعي (Acoustic neuroma) في الصماخ السمعي الداخلي الأيسر", "التسمم الدوائي بالستربتوميسين أو الكينين أو جرعات عالية من الأسبرين", "انثقاب الغشاء الطبلي الأيسر والتهاب الأذن الوسطى القيحي المزمن", "أذية القوقعة أو العصب القوقعي الأيسر نتيجة التعرض المطول لضجيج عالٍ"], "correct": 2, "explanation": "النتائج تشير إلى صمم حسي عصبي أيسر (ويبر ينحاز للسليمة، ورين إيجابي لأن التوصيل الهوائي يبقى أفضل من العظمي رغم انخفاض كليهما). انثقاب الغشاء الطبلي والتهاب الأذن الوسطى يسببان صمماً *توصيلياً*."}, {"q": "في نقص السمع الشيخي (Presbycusis)، أين تتوضع الآفة التنكسية بدقة وما التواترات الصوتية التي تُفقد أولاً؟", "options": ["في ذروة القوقعة عند القويرة (Helicotrema)، وتُفقد التواترات المنخفضة (20-500 Hz)", "في المليمترات القليلة الأولى من اللفة القاعدية للقوقعة، وتُفقد التواترات المرتفعة (4000-8000 Hz)", "في النوى القوقعية على أرضية البطين الرابع، وتُفقد تواترات المحادثة (300-3000 Hz)", "في العضلة الركابية، وتُفقد التواترات المتوسطة (1000-2000 Hz)"], "correct": 1, "explanation": "ينتج نقص السمع الشيخي عن أمراض تنكسية لعضو كورتي في المليمترات القليلة الأولى من اللفة القاعدية للقوقعة، مما يؤدي لفقدان التواترات المرتفعة من 4000 إلى 8000 Hz."}, {"q": "في تخطيط الاستجابة المحرضة للسمع في جذع الدماغ (BAER)، أيٌّ من المطابقات التالية بين رقم الموجة والمحطة التشريحية المولدة لها غير صحيحة؟", "options": ["الموجة I ← العصب السمعي (القوقعي)", "الموجة III ← النواة الزيتونية العلوية", "الموجة V ← الجسم الركبي الإنسي", "الموجة VII ← التشعع السمعي"], "correct": 2, "explanation": "الموجة V توافق الأكيمة السفلية (Inferior colliculus)، بينما الموجة VI توافق الجسم الركبي الإنسي (Medial geniculate body)."}, {"q": "كل ما يلي صحيح فيما يتعلق بتشريح التيه وفيزيولوجيا الخلايا المشعرة الدهليزية ما عدا:", "options": ["يمتلئ التيه الغشائي باللمف الداخلي (Endolymph)، بينما يملأ اللمف المحيطي الفراغ بين التيه العظمي والغشائي", "تستجيب القنوات نصف الدائرية للتسارع والتباطؤ الزاوي للرأس، بينما تستجيب القريبة والكييس للتسارع الخطي والجاذبية", "يؤدي انحناء الأهداب الساكنة (Stereocilia) بعيداً عن الهدب الحركي (Kinocilium) إلى فتح القنوات وإزالة استقطاب الخلية المشعرة", "الرمال الدماغية (Otoconia) هي بلورات دقيقة من كربونات الكالسيوم تتوضع على الغشاء الهلامي فوق الخلايا المشعرة في القريبة والكييس"], "correct": 2, "explanation": "يكون جريان اللمف الداخلي *باتجاه* الهدب الحركي (Kinocilium) منبهاً (يفتح القنوات)، في حين يكون الجريان *بعيداً* عن الهدب الحركي مثبطاً (يغلق القنوات)."}, {"q": "أيٌّ من العبارات التالية تصف بدقة عقدة سكاربا (Scarpa's ganglion) والمدخلات الواردة إلى النوى الدهليزية؟", "options": ["تحوي عقدة سكاربا عصبونات أحادية القطب تتشكل من قسمين: قسم من القوقعة وقسم من القنوات الهلالية", "تتلقى النوى الدهليزية مدخلات من العصبونات ثنائية القطب لعقدة سكاربا، ومن الفص الندفي العقيدي واللهاة والدودة والنواة القمية للمخيخ", "لا تتلقى النوى الدهليزية أي ألياف من النواة الدهليزية في الجانب المقابل", "تتلقى الخلايا المشعرة الدهليزية أليافاً صادرًة منبهةً من النوى الدهليزية لزيادة حساسيتها"], "correct": 1, "explanation": "تحوي عقدة سكاربا عصبونات *ثنائية القطب* (قسم من القنوات الهلالية وقسم من القريبة والكييس)، وتتلقى النوى الدهليزية منها ومن الفص الندفي العقيدي واللهاة والدودة والنواة القمية للمخيخ ومن النواة الدهليزية المقابلة، وتُرسل أليافاً *مثبطة* للخلايا المشعرة."}, {"q": "فيما يخص السبل الصادرة عن النوى الدهليزية، أيٌّ من المطابقات التالية صحيحة تماماً؟", "options": ["السبيل الدهليزي الشوكي الوحشي (سبيل ديترز) ← ينتهي في الصفيحة VIII و VII للقرن الأمامي، ويسهّل عمل العضلات الباسطة ويثبط القابضة للمحافظة على التوازن", "السبيل الدهليزي الشوكي الإنسي ← يمتد إلى النخاع الشوكي القطني العجزي لتنظيم وضعية الأطراف السفلية", "السبيل الدهليزي المخيخي ← ينشأ من النواة الدهليزية الوحشية حصراً ويدخل المخيخ عبر السويقة المخيخية العلوية", "السبيل الدهليزي المهادي ← ينتهي في النواة البطنية الخلفية الإنسية (VPM) ومنها إلى الفص الصدغي"], "correct": 0, "explanation": "السبيل الدهليزي الشوكي الوحشي ينتهي في الصفيحتين VIII و VII ويسهّل الباسطات ويثبط القابضات. أما الإنسي فيمتد للنخاع الرقبي فقط (تمادي MLF)، والمخيخي ينشأ من العلوية والسفلية والإنسية عبر السويقة السفلية، والمهادي ينتهي في VPI ومنها للفص الجداري."}, {"q": "عند تدوير رأس شخص سليم بسرعة نحو اليمين أثناء فحص المنعكس العيني الرأسي (Oculocephalic reflex)، أيٌّ من الآليات العصبية التالية تفسر حركة العينين بدقة؟", "options": ["يتحرك اللمف الداخلي نحو اليمين منبهاً المعقد الدهليزي الأيمن، الذي ينشط نواة المبعد اليمنى ومحرك العين اليسرى فتتحرك العينان نحو اليمين", "يتحرك اللمف الداخلي نحو اليسار (عكس الدوران) منبهاً المعقد الدهليزي الأيمن، الذي ينشط نواة المبعد اليسرى ونواة محرك العين اليمنى فتتحرك العينان نحو اليسار", "يتنبه المعقد الدهليزي الأيسر وينشط نواة المبعد اليسرى ومحرك العين اليمنى فتتحرك العينان نحو اليمين", "تتحرك العينان بنفس اتجاه تدوير الرأس (نحو اليمين) في الحالة السليمة لإبقاء الخيال على النقرة المركزية"], "correct": 1, "explanation": "عند تدوير الرأس لليمين، يدور اللمف الداخلي عكس الدوران (لليسار) فينبه المعقد الدهليزي الأيمن ويثبط الأيسر. يتصل المعقد الدهليزي الأيمن المنبه بنواة المبعد المقابلة (اليسرى) ومنها عبر MLF لمحرك العين الموافق (الأيمن)، فتتحرك العينان بشكل متقارن نحو *اليسار*."}, {"q": "حالة سريرية: شاب في حالة سبات (غيبوبة) أُجري له اختبار الرأرأة الحرارية (Caloric test) برفع رأسه بزاوية 30 درجة وحقن ماء بارد في الصماخ السمعي الخارجي الأيمن. أظهرت المراقبة انحراف العين اليمنى (المبعدة) نحو اليمين، بينما بقيت العين اليسرى في المنتصف ولم تقترب نحو اليمين. ما التشخيص الأدق لحالة هذا المريض؟", "options": ["شخص طبيعي مستيقظ سليم القشرة المخية وجذع الدماغ", "مريض فاقد للوعي بسبب أذية قشرية مخية مع سلامة جذع الدماغ والحزمة الطولانية الإنسية", "مريض في غيبوبة لديه أذية قشرية مترافقة مع أذية في الحزمة الطولانية الإنسية (MLF) ثنائية الجانب", "مريض لديه تخريب شامل في القسم السفلي لجذع الدماغ والنوى الدهليزية"], "correct": 2, "explanation": "عند غياب الوعي بسبب أذية مخية (فقدان المكون السريع للرأرأة)، يسيطر المكون البطيء فتنحرف العينان نحو جهة الماء البارد (اليمين) إذا كان جذع الدماغ سليماً. أما إذا انحرفت العين المبعدة فقط (اليمنى) وبقيت العين المقربة (اليسرى) ثابتة، فهذا يدل على أذية MLF ثنائية الجانب."}, {"q": "كل ما يلي صحيح حول الرأرأة الدهليزية واختباراتها عند الشخص السليم ما عدا:", "options": ["تُسمى الرأرأة دوماً بحسب اتجاه المكون التعويضي السريع (القشري)", "في الرأرأة التالية للتدوير (Postrotational nystagmus)، إذا أُدير الرأس لليمين ثم أُوقف فجأة، يكون المكون السريع نحو اليسار", "لإجراء الاختبار الحراري وتنبيه القناة نصف الدائرية الأفقية، يُمال الرأس للخلف بزاوية 30 درجة في وضعية الجلوس، أو يُرفع 60 درجة في وضعية الاستلقاء", "تُختصر قاعدة الاستجابة الحرارية الطبيعية بكلمة COWS (البارد للمقابل والساخن للموافق)"], "correct": 2, "explanation": "لجعل القناة نصف الدائرية الأفقية بوضعية عمودية مثالية للتنبيه الحراري، يُمال الرأس للخلف بزاوية *60 درجة* عند الجلوس، أو يُرفع الرأس بزاوية *30 درجة* عند الاستلقاء (العكس مما ورد في الخيار)."}, {"q": "حالة سريرية: مريض تعرض لاحتشاء في جذع الدماغ أدى إلى ظاهرة صمل فصل الدماغ (Decerebrate rigidity). أين يتوضع مستوى الآفة، وما الآلية الفيزيولوجية والوضعية السريرية المميزة؟", "options": ["فوق النواة الحمراء (في المحفظة الداخلية)، ويتميز بقبض الذراع والمعصم والأصابع وبسط الطرفين السفليين", "بين النواة الحمراء والنوى الدهليزية، وينجم عن فرط النشاط التوتري للتشكيلات الشبكية الجسرية والنواة الدهليزية الوحشية مما يسبب بسط وتقريب وفرط كب للذراعين وبسط القدمين مع قبض أخمصي", "أسفل النوى الدهليزية في البصلة السيسائية، وينجم عن تثبيط النواة الدهليزية الوحشية مما يسبب رخاوة عضلية شاملة", "في المخيخ، ويتميز بفرط مقوية العضلات القابضة في الأطراف الأربعة"], "correct": 1, "explanation": "يحدث صمل فصل الدماغ بسبب آفة في جذع الدماغ *بين النواة الحمراء والنوى الدهليزية*، مما يحرر التشكيلات الشبكية الجسرية والنواة الدهليزية الوحشية فتنشط الباسطات: بسط وتقريب وفرط كب للذراعين وقبض الأصابع، وبسط القدمين مع قبض أخمصي."}, {"q": "أيٌّ من المطابقات التالية بين العصب القحفي الناقل لحس التذوق والعقدة التي تحوي أجسام عصبونات المرتبة الأولى صحيحة تماماً؟", "options": ["العصب الوجهي (CN VII) ← العقدة الصخرية (Petrosal ganglion)", "العصب اللساني البلعومي (CN IX) ← العقدة العقدة (Nodose ganglion)", "العصب المبهم (CN X) ← العقدة العقدة (Nodose ganglion) وينقل الذوق من الفلكة والحنجرة", "العصب مثلث التوائم (CN V) ← العقدة الركبية (Geniculate ganglion)"], "correct": 2, "explanation": "عصبونات المرتبة الأولى للتذوق (أحادية القطب) تقع في: العقدة الركبية لـ CN VII، والعقدة الصخرية لـ CN IX، والعقدة العقدة (Nodose) لـ CN X (من الفلكة والحنجرة)."}, {"q": "كل ما يلي صحيح فيما يخص المسار المركزي لحس التذوق (Gustatory Pathway) ما عدا:", "options": ["تنتهي ألياف التذوق في الجزء العلوي من النواة المنفردة (Solitarius nucleus) والذي يُدعى بالنواة الذوقية", "تصعد ألياف الذوق من النواة المنفردة في الجانب ذاته عبر السبيل الغطائي المركزي (Central tegmental tract) إلى النواة البطنية الخلفية الإنسية للمهاد (VPM)", "تُسقط النواة جانب العضدية (Parabrachial nucleus) في الجسر المدخلات الذوقية إلى الوطاء واللوزة", "تقع القشرة الذوقية الأولية في التلفيف الصدغي العلوي (الباحة 22) وتُسقط أليافها مباشرةً إلى المهاد"], "correct": 3, "explanation": "تقع القشرة الذوقية في الوصاد الجداري والقشرة جانب الجزيرة (الباحة 43)، وتُسقط أليافها عبر القشرة الأنفية الداخلية (الباحة 28) إلى التشكيل الحصيني."}, {"q": "حالة سريرية: مريض خضع لعمل جراحي في الأذن الوسطى اليمنى، وبعد العملية اشتكى من فقدان حس التذوق (Ageusia) في الثلثين الأماميين من نصف اللسان الأيمن مع جفاف جزئي في الفم. ما العصب الذي تضرر أثناء الجراحة وأين تقع أجسام عصبوناته الذوقية؟", "options": ["العصب اللساني البلعومي (CN IX) — العقدة الصخرية", "عصب حبل الطبل (Chorda tympani) فرع العصب الوجهي (CN VII) — العقدة الركبية", "العصب اللساني فرع العصب الفكي السفلي (V3) — العقدة مثلثية التوائم", "الفرع الحنجري العلوي للعصب المبهم (CN X) — العقدة العقدة"], "correct": 1, "explanation": "يمر عصب حبل الطبل (فرع CN VII) عبر جوف الأذن الوسطى حاملاً ألياف الذوق من الثلثين الأماميين للسان والألياف نظيرة الودية للغدتين تحت الفك وتحت اللسان، وتقع أجسام عصبوناته الذوقية في العقدة الركبية."}, {"q": "أيٌّ من الحواس التالية تتبع للوارد الحشوي الخاص (SVA) وأيٌّ منها تتبع للوارد الجسمي الخاص (SSA) على الترتيب؟", "options": ["الشم والتذوق (SVA) — الرؤية والسمع والتوازن (SSA)", "الشم والرؤية (SVA) — التذوق والسمع والتوازن (SSA)", "التذوق والسمع (SVA) — الشم والرؤية والتوازن (SSA)", "الشم فقط (SVA) — التذوق والرؤية والسمع والتوازن (SSA)"], "correct": 0, "explanation": "الشم (CN I) والتذوق (CN VII, IX, X) هما إحساسان كيميائيان يتبعان للوارد الحشوي الخاص (SVA)، بينما الرؤية (CN II) والسمع والتوازن (CN VIII) تتبع للوارد الجسمي الخاص (SSA)."}, {"q": "بمقارنة النوى المهادية التي تتمشبك فيها الطرق الحسية المدروسة في المحاضرة، أيٌّ من المطابقات التالية خاطئة؟", "options": ["الطريق البصري ← الجسم الركبي الوحشي (LGB)", "الطريق السمعي ← الجسم الركبي الإنسي (MGB)", "الطريق الدهليزي ← النواة البطنية الخلفية السفلية (VPI)", "الطريق الذوقي ← النواة البطنية الخلفية الوحشية (VPL)"], "correct": 3, "explanation": "ينتهي الطريق الذوقي في النواة البطنية الخلفية *الإنسية* للمهاد (VPM)، وليس الوحشية (VPL)."}, {"q": "أيٌّ من الطرق التالية يمر في القسم *تحت العدسي* (Sublenticular) للمحفظة الداخلية، وأيٌّ منها يمر في القسم *خلف العدسي* (Retrolenticular) على الترتيب؟", "options": ["التشعع البصري (تحت العدسي) — التشعع السمعي (خلف العدسي)", "التشعع السمعي (تحت العدسي) — التشعع البصري (خلف العدسي)", "السبيل الذوقي المهادي (تحت العدسي) — السبيل الدهليزي المهادي (خلف العدسي)", "عروة بوم (تحت العدسي) — عروة ماير (خلف العدسي)"], "correct": 1, "explanation": "يمر التشعع السمعي من القسم تحت العدسي للمحفظة الداخلية (لقربه من الفص الصدغي)، بينما يمر التشعع البصري في الجزء خلف العدسي للمحفظة الداخلية."}, {"q": "كل ما يلي من الوظائف أو الارتباطات التشريحية المثبتة للحزمة الطولانية الإنسية (MLF) ما عدا:", "options": ["تمتد من النخاع الشوكي الرقبي إلى الناحية العلوية للدماغ المتوسط وتربط المعقد الدهليزي بنوى الأعصاب III و IV و VI", "تربط النواة الحسية الرئيسية للعصب مثلث التوائم (CN V) بالنواة الحركية للعصب الوجهي (CN VII) لتواسط المنعكس القرني", "تربط نواة العصب المبعد (CN VI) في أحد الجانبين بنواة المستقيمة الإنسية (CN III) في الجانب المقابل للتحديق الأفقي المقترن", "تُعد ضرورية لإتمام منعكس تقارب العينين (Convergence) عند التركيز على جسم قريب، وتؤدي أذيتها لفقدان التقارب"], "correct": 3, "explanation": "في متلازمة الحزمة الطولانية الإنسية (MLF syndrome)، يحدث شلل المستقيمة الإنسية عند التحديق الوحشي المقترن، ولكن *يبقى تقارب العينين (Convergence) طبيعياً وسليماً* لأنه يتواسط عبر نواة برليا مباشرة."}, {"q": "أيٌّ من الخلايا المستقبلة التالية في جسم الإنسان تمتلك القدرة على التجدد والاستبدال المستمر طوال الحياة وفقاً لما ورد في المحاضرة؟", "options": ["الخلايا المستقبلة الشمية في سقف جوف الأنف والخلايا المستقبلة الذوقية في البراعم الذوقية", "العصي والمخاريط في الشبكية والخلايا المشعرة في عضو كورتي", "الخلايا المشعرة في الأعراف المجلية للقنوات نصف الدائرية والبقعة في القريبة والكييس", "الخلايا العقدية في الشبكية والعصبونات ثنائية القطب في العقدة الحلزونية"], "correct": 0, "explanation": "تتميز كل من الخلايا المستقبلة الشمية (المهدبة الشمية) والخلايا المستقبلة الذوقية (في البراعم الذوقية) بقدرتها على التجدد والاستبدال المستمر عبر الحياة."}, {"q": "حالة سريرية: مريض يعاني من صداع معند، غثيان وإقياء، ووذمة حليمة العصب البصري، بالإضافة إلى هلوسات شمية متكررة (يشم روائح كريهة غير موجودة). أين يُرجّح توضع الكتلة الورمية لديه؟", "options": ["في الزاوية الجسرية المخيخية تضغط على العصب الثامن", "في معقف التلفيف جانب الحصين (Uncus) في الفص الصدغي", "في التلم الشمي الأيمن ضاغطة على العصب البصري الأيمن", "في الغدة النخامية ضاغطة على مركز التصالب البصري"], "correct": 1, "explanation": "الهلوسات الشمية (Uncinate fits) هي علامة سريرية مميزة لآفة تخريشية في معقف التلفيف جانب الحصين (Uncus) المجاور لحصان البحر."}, {"q": "فيما يخص العصب البصري (CN II)، كل ما يلي صحيح من الناحية التشريحية والسريرية ما عدا:", "options": ["يُعد حزمة ألياف مغمدة بالنخاعين من الجهاز العصبي المركزي (مشتق من الحويصلة البصرية للدماغ البيني) وليس عصباً محيطياً حقيقياً", "يُغلف بالأم الحنون والعنكبوتية والجافية، لذلك يحيط به الحيز تحت العنكبوتي المملوء بالسائل الدماغي الشوكي", "يتلقى ترويته الدموية من الشريان الشبكي المركزي، الشرايين الحنونية، الشرايين الهدبية الخلفية، ومسبع ويلس", "يسبب قطعه الكامل في الجانب الأيمن عمى شقياً مماثلاً أيسر مع بقاء المنعكس الضوئي الحدقي المباشر في العين اليمنى"], "correct": 3, "explanation": "قطع العصب البصري الأيمن الكامل يسبب *عمى تاماً في العين اليمنى* (Total anopia) مع بقاء الرؤية طبيعية في العين اليسرى (لكن ثنائية البعد)، ويؤدي لغياب المنعكس الحدقي المباشر عند تنبيه العين اليمنى."}, {"q": "أيٌّ من البنى القشرية التالية تتصل بالقشرة الأنفية الداخلية (Entorhinal cortex - الباحة 28) لإيصال المعلومات إلى التشكيل الحصيني (Hippocampal formation)؟", "options": ["القشرة الشمية الأولية (الباحة 34) والقشرة الذوقية (الباحة 43) كلتاهما", "القشرة البصرية الأولية (الباحة 17) والقشرة السمعية الأولية (الباحتان 41-42)", "باحة العين الجبهية (الباحة 8) وباحات العين القذالية (18-19)", "القشرة الدهليزية في الفص الجداري فقط"], "correct": 0, "explanation": "تسقط كل من القشرة الشمية الأولية (الباحة 34) والقشرة الذوقية في منطقة الجزيرة (الباحة 43) أليافاً عبر القشرة الأنفية الداخلية (الباحة 28) إلى التشكيل الحصيني."}, {"q": "ما البنية التي تفصل بين اللمف الداخلي (Endolymph) في السلم المتوسط (القناة القوقعية) وبين اللمف المحيطي (Perilymph) في السلم الدهليزي والسلم الطبلي على الترتيب؟", "options": ["الغشاء القاعدي (Basilar membrane) يفصله عن السلم الدهليزي — الغشاء الدهليزي (غشاء رايسنر) يفصله عن السلم الطبلي", "الغشاء الدهليزي (غشاء رايسنر Reissner's membrane) يفصله عن السلم الدهليزي — الغشاء القاعدي يفصله عن السلم الطبلي", "الغشاء السقفي (Tectorial membrane) يفصله عن السلم الدهليزي — الرباط الحلزوني يفصله عن السلم الطبلي", "الصفيحة الحلزونية العظمية تفصله عن السلم الدهليزي — الغشاء الطبلي الثانوي يفصله عن السلم الطبلي"], "correct": 1, "explanation": "يحد القناة القوقعية (السلم المتوسط) من الأعلى الغشاء الدهليزي (غشاء رايسنر) ليفصلها عن السلم الدهليزي، ومن الأسفل الغشاء القاعدي ليفصلها عن السلم الطبلي (كما يظهر في الرسم التشريحي للقوقعة ص 33)."}];
+
+let currentIndex = 0;
+let userAnswers = new Array(QUESTIONS.length).fill(null);
+let secondsElapsed = 0;
+let timerInterval = null;
+let reviewModeOnlyWrong = false;
+
+const letters = ['أ', 'ب', 'ج', 'د'];
+
+function startTimer() {
+  clearInterval(timerInterval);
+  timerInterval = setInterval(() => {
+    secondsElapsed++;
+    const mins = String(Math.floor(secondsElapsed / 60)).padStart(2, '0');
+    const secs = String(secondsElapsed % 60).padStart(2, '0');
+    document.getElementById('hudTimer').textContent = `${mins}:${secs}`;
+  }, 1000);
+}
+
+function detectBadge(qText) {
+  if (qText.includes('حالة سريرية')) {
+    return { text: '🩺 حالة سريرية (Clinical Case)', cls: 'badge-clinical' };
+  } else if (qText.includes('ما عدا')) {
+    return { text: '⚠️ كل ما يلي صحيح ما عدا', cls: 'badge-except' };
+  } else {
+    return { text: '🧠 فهم واستنتاج تشريحي', cls: 'badge-deep' };
+  }
+}
+
+function renderQuestion() {
+  const item = QUESTIONS[currentIndex];
+  document.getElementById('qNumberBadge').textContent = `السؤال ${currentIndex + 1} من ${QUESTIONS.length}`;
+  document.getElementById('hudIndex').textContent = `${currentIndex + 1} / ${QUESTIONS.length}`;
+
+  const badge = detectBadge(item.q);
+  const badgeEl = document.getElementById('qTypeBadge');
+  badgeEl.textContent = badge.text;
+  badgeEl.className = `q-badge ${badge.cls}`;
+
+  document.getElementById('qText').textContent = item.q;
+
+  const optionsGrid = document.getElementById('optionsGrid');
+  optionsGrid.innerHTML = '';
+
+  const answeredIdx = userAnswers[currentIndex];
+
+  item.options.forEach((optText, idx) => {
+    const btn = document.createElement('button');
+    btn.className = 'option-btn';
+    btn.innerHTML = `<span class="opt-letter">${letters[idx]}</span><span>${optText}</span>`;
+
+    if (answeredIdx !== null) {
+      btn.disabled = true;
+      if (idx === item.correct) {
+        btn.classList.add('correct');
+      } else if (idx === answeredIdx) {
+        btn.classList.add('wrong');
+      }
+    } else {
+      btn.onclick = () => selectOption(idx);
+    }
+
+    optionsGrid.appendChild(btn);
+  });
+
+  const expBox = document.getElementById('explanationBox');
+  if (answeredIdx !== null) {
+    document.getElementById('explanationText').textContent = item.explanation;
+    expBox.classList.add('show');
+  } else {
+    expBox.classList.remove('show');
+  }
+
+  document.getElementById('btnPrev').disabled = (currentIndex === 0);
+  document.getElementById('btnNext').textContent = (currentIndex === QUESTIONS.length - 1) ? 'إنهاء وعرض النتيجة 🏁' : 'السؤال التالي ←';
+
+  updateHUD();
+  renderMap();
+}
+
+function selectOption(idx) {
+  if (userAnswers[currentIndex] !== null) return;
+  userAnswers[currentIndex] = idx;
+  renderQuestion();
+}
+
+function updateHUD() {
+  const answeredCount = userAnswers.filter(a => a !== null).length;
+  const correctCount = userAnswers.reduce((acc, ans, i) => acc + (ans === QUESTIONS[i].correct ? 1 : 0), 0);
+
+  document.getElementById('hudScore').textContent = correctCount;
+  document.getElementById('progressText').textContent = `تمت الإجابة على ${answeredCount} من ${QUESTIONS.length} سؤالاً`;
+
+  const accPct = answeredCount > 0 ? Math.round((correctCount / answeredCount) * 100) : 0;
+  document.getElementById('accuracyText').textContent = `الدقة: ${accPct}%`;
+
+  const progressPct = Math.max(2, Math.round((answeredCount / QUESTIONS.length) * 100));
+  document.getElementById('progressFill').style.width = `${progressPct}%`;
+}
+
+function nextQuestion() {
+  if (reviewModeOnlyWrong) {
+    for (let i = currentIndex + 1; i < QUESTIONS.length; i++) {
+      if (userAnswers[i] !== QUESTIONS[i].correct) {
+        currentIndex = i;
+        renderQuestion();
+        return;
+      }
+    }
+    finishQuiz();
+    return;
+  }
+
+  if (currentIndex < QUESTIONS.length - 1) {
+    currentIndex++;
+    renderQuestion();
+  } else {
+    finishQuiz();
+  }
+}
+
+function prevQuestion() {
+  if (reviewModeOnlyWrong) {
+    for (let i = currentIndex - 1; i >= 0; i--) {
+      if (userAnswers[i] !== QUESTIONS[i].correct) {
+        currentIndex = i;
+        renderQuestion();
+        return;
+      }
+    }
+    return;
+  }
+
+  if (currentIndex > 0) {
+    currentIndex--;
+    renderQuestion();
+  }
+}
+
+function toggleMap() {
+  document.getElementById('qMapPanel').classList.toggle('open');
+}
+
+function renderMap() {
+  const grid = document.getElementById('qMapGrid');
+  grid.innerHTML = '';
+  QUESTIONS.forEach((q, idx) => {
+    const dot = document.createElement('button');
+    dot.className = 'map-dot';
+    dot.textContent = idx + 1;
+    if (idx === currentIndex) dot.classList.add('active');
+    if (userAnswers[idx] !== null) {
+      dot.classList.add(userAnswers[idx] === q.correct ? 'ans-correct' : 'ans-wrong');
+    }
+    dot.onclick = () => {
+      currentIndex = idx;
+      document.getElementById('resultScreen').classList.remove('show');
+      document.getElementById('quizCard').style.display = 'block';
+      renderQuestion();
+    };
+    grid.appendChild(dot);
+  });
+}
+
+function finishQuiz() {
+  clearInterval(timerInterval);
+  const correctCount = userAnswers.reduce((acc, ans, i) => acc + (ans === QUESTIONS[i].correct ? 1 : 0), 0);
+  const wrongCount = QUESTIONS.length - correctCount;
+  const pct = Math.round((correctCount / QUESTIONS.length) * 100);
+
+  document.getElementById('quizCard').style.display = 'none';
+  document.getElementById('resultScreen').classList.add('show');
+
+  document.getElementById('finalPct').textContent = `${pct}%`;
+  document.getElementById('finalFrac').textContent = `${correctCount} / ${QUESTIONS.length}`;
+  document.getElementById('resCorrect').textContent = correctCount;
+  document.getElementById('resWrong').textContent = wrongCount;
+  document.getElementById('resTime').textContent = document.getElementById('hudTimer').textContent;
+
+  const rankTitle = document.getElementById('rankTitle');
+  const rankDesc = document.getElementById('rankDesc');
+
+  if (pct >= 85) {
+    rankTitle.textContent = '⚔️ رتبة: القائد إرفين سميث / ليفاي أكرمان';
+    rankDesc.textContent = 'سيطرة استثنائية على الطرق العصبية داخل الدماغ! دقتك في الحالات السريرية والتشريح الدقيق تؤهلك لأعلى العلامات الامتحانية.';
+  } else if (pct >= 70) {
+    rankTitle.textContent = '🛡️ رتبة: نخبة فيلق الاستطلاع';
+    rankDesc.textContent = 'أداء قوي جداً! لديك فهم متين لمعظم المسارات العصبية، ومراجعة سريعة لأخطائك ستجعلك متمكناً بنسبة 100%.';
+  } else if (pct >= 50) {
+    rankTitle.textContent = '🗡️ رتبة: جندي فيلق الاستطلاع';
+    rankDesc.textContent = 'بداية جيدة في مواجهة أسئلة بمستوى امتحاني صعب. راجع التفسيرات السريرية لكل سؤال لتثبيت التفاصيل الدقيقة.';
+  } else {
+    rankTitle.textContent = '🔥 رتبة: متدرب الفيلق الـ 104';
+    rankDesc.textContent = 'الأسئلة مصممة لتكون صعبة ودقيقة جداً! استعن بالتفسيرات المرفقة مع كل سؤال وأعد المحاولة وستلاحظ فرقاً كبيراً.';
+  }
+}
+
+function reviewMistakes() {
+  const firstWrong = userAnswers.findIndex((ans, i) => ans !== QUESTIONS[i].correct);
+  if (firstWrong === -1) {
+    alert('مذهل! لا توجد لديك أي أخطاء لمراجعتها.');
+    return;
+  }
+  reviewModeOnlyWrong = true;
+  currentIndex = firstWrong;
+  document.getElementById('resultScreen').classList.remove('show');
+  document.getElementById('quizCard').style.display = 'block';
+  renderQuestion();
+}
+
+function restartQuiz() {
+  userAnswers = new Array(QUESTIONS.length).fill(null);
+  currentIndex = 0;
+  secondsElapsed = 0;
+  reviewModeOnlyWrong = false;
+  document.getElementById('hudTimer').textContent = '00:00';
+  document.getElementById('resultScreen').classList.remove('show');
+  document.getElementById('quizCard').style.display = 'block';
+  
+// ====== مؤثرات صوتية عند الإجابة: صوت الفوز وصوت اليأس ======
+let sfxEnabled = true;
+let sfxCtx = null;
+
+function ensureSfxContext() {
+  if (!sfxCtx) {
+    sfxCtx = new (window.AudioContext || window.webkitAudioContext)();
+  }
+  if (sfxCtx.state === 'suspended') {
+    sfxCtx.resume();
+  }
+}
+
+function toggleSfx() {
+  sfxEnabled = !sfxEnabled;
+  const btn = document.getElementById('sfxToggleBtn');
+  if (btn) {
+    if (sfxEnabled) {
+      btn.textContent = '🔔 المؤثرات الصوتية: مفعّلة';
+      btn.classList.add('sfx-active');
+    } else {
+      btn.textContent = '🔕 المؤثرات الصوتية: مكتومة';
+      btn.classList.remove('sfx-active');
+    }
+  }
+}
+
+// صوت الفوز: تصاعد لحني مشرق وواثق (C5 -> E5 -> G5 -> C6)
+function playVictorySound() {
+  if (!sfxEnabled) return;
+  ensureSfxContext();
+  const now = sfxCtx.currentTime;
+  const notes = [
+    { freq: 523.25, start: 0.00, dur: 0.16, gain: 0.18 }, // C5
+    { freq: 659.25, start: 0.11, dur: 0.16, gain: 0.18 }, // E5
+    { freq: 783.99, start: 0.22, dur: 0.20, gain: 0.20 }, // G5
+    { freq: 1046.50, start: 0.34, dur: 0.45, gain: 0.22 } // C6
+  ];
+
+  notes.forEach((n) => {
+    const osc = sfxCtx.createOscillator();
+    const g = sfxCtx.createGain();
+    osc.type = 'triangle';
+    osc.frequency.setValueAtTime(n.freq, now + n.start);
+
+    g.gain.setValueAtTime(0.001, now + n.start);
+    g.gain.linearRampToValueAtTime(n.gain, now + n.start + 0.025);
+    g.gain.exponentialRampToValueAtTime(0.0008, now + n.start + n.dur);
+
+    osc.connect(g);
+    g.connect(sfxCtx.destination);
+    osc.start(now + n.start);
+    osc.stop(now + n.start + n.dur + 0.03);
+  });
+}
+
+// صوت اليأس: هبوط درامي ثقيل وحزين مع انزلاق ترددي منخفض
+function playDespairSound() {
+  if (!sfxEnabled) return;
+  ensureSfxContext();
+  const now = sfxCtx.currentTime;
+
+  const steps = [
+    { freqStart: 311.13, freqEnd: 293.66, start: 0.00, dur: 0.28, gain: 0.20 }, // Eb4 -> D4
+    { freqStart: 277.18, freqEnd: 246.94, start: 0.24, dur: 0.32, gain: 0.20 }, // Db4 -> B3
+    { freqStart: 220.00, freqEnd: 146.83, start: 0.52, dur: 0.65, gain: 0.24 }  // A3 -> D3 (هبوط يأس ثقيل)
+  ];
+
+  steps.forEach((s) => {
+    const osc = sfxCtx.createOscillator();
+    const filter = sfxCtx.createBiquadFilter();
+    const g = sfxCtx.createGain();
+
+    osc.type = 'sawtooth';
+    osc.frequency.setValueAtTime(s.freqStart, now + s.start);
+    osc.frequency.exponentialRampToValueAtTime(s.freqEnd, now + s.start + s.dur);
+
+    filter.type = 'lowpass';
+    filter.frequency.setValueAtTime(780, now + s.start);
+    filter.frequency.exponentialRampToValueAtTime(220, now + s.start + s.dur);
+
+    g.gain.setValueAtTime(0.001, now + s.start);
+    g.gain.linearRampToValueAtTime(s.gain, now + s.start + 0.03);
+    g.gain.exponentialRampToValueAtTime(0.0008, now + s.start + s.dur);
+
+    osc.connect(filter);
+    filter.connect(g);
+    g.connect(sfxCtx.destination);
+    osc.start(now + s.start);
+    osc.stop(now + s.start + s.dur + 0.04);
+  });
+}
+
+const _origSelectOption = selectOption;
+selectOption = function(idx) {
+  if (userAnswers[currentIndex] !== null) return;
+  const isRight = (idx === QUESTIONS[currentIndex].correct);
+  if (isRight) {
+    playVictorySound();
+  } else {
+    playDespairSound();
+  }
+  _origSelectOption(idx);
+};
+
+startTimer();
+  renderQuestion();
+}
+
+function openBgModal() {
+  document.getElementById('bgModal').classList.add('open');
+}
+
+function closeBgModal() {
+  document.getElementById('bgModal').classList.remove('open');
+}
+
+function applyCustomBg() {
+  const urlVal = document.getElementById('bgUrlInput').value.trim();
+  const fileInput = document.getElementById('bgFileInput');
+
+  if (fileInput.files && fileInput.files[0]) {
+    const reader = new FileReader();
+    reader.onload = function(e) {
+      document.documentElement.style.setProperty('--bg-image', `url('${e.target.result}')`);
+      closeBgModal();
+    };
+    reader.readAsDataURL(fileInput.files[0]);
+  } else if (urlVal) {
+    document.documentElement.style.setProperty('--bg-image', `url('${urlVal}')`);
+    closeBgModal();
+  } else {
+    closeBgModal();
+  }
+}
+
+// دعم التنقل بلوحة المفاتيح
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'ArrowLeft') nextQuestion();
+  if (e.key === 'ArrowRight') prevQuestion();
+});
+
+
+// ====== مؤثرات صوتية عند الإجابة: صوت الفوز وصوت اليأس ======
+let sfxEnabled = true;
+let sfxCtx = null;
+
+function ensureSfxContext() {
+  if (!sfxCtx) {
+    sfxCtx = new (window.AudioContext || window.webkitAudioContext)();
+  }
+  if (sfxCtx.state === 'suspended') {
+    sfxCtx.resume();
+  }
+}
+
+function toggleSfx() {
+  sfxEnabled = !sfxEnabled;
+  const btn = document.getElementById('sfxToggleBtn');
+  if (btn) {
+    if (sfxEnabled) {
+      btn.textContent = '🔔 المؤثرات الصوتية: مفعّلة';
+      btn.classList.add('sfx-active');
+    } else {
+      btn.textContent = '🔕 المؤثرات الصوتية: مكتومة';
+      btn.classList.remove('sfx-active');
+    }
+  }
+}
+
+// صوت الفوز: تصاعد لحني مشرق وواثق (C5 -> E5 -> G5 -> C6)
+function playVictorySound() {
+  if (!sfxEnabled) return;
+  ensureSfxContext();
+  const now = sfxCtx.currentTime;
+  const notes = [
+    { freq: 523.25, start: 0.00, dur: 0.16, gain: 0.18 }, // C5
+    { freq: 659.25, start: 0.11, dur: 0.16, gain: 0.18 }, // E5
+    { freq: 783.99, start: 0.22, dur: 0.20, gain: 0.20 }, // G5
+    { freq: 1046.50, start: 0.34, dur: 0.45, gain: 0.22 } // C6
+  ];
+
+  notes.forEach((n) => {
+    const osc = sfxCtx.createOscillator();
+    const g = sfxCtx.createGain();
+    osc.type = 'triangle';
+    osc.frequency.setValueAtTime(n.freq, now + n.start);
+
+    g.gain.setValueAtTime(0.001, now + n.start);
+    g.gain.linearRampToValueAtTime(n.gain, now + n.start + 0.025);
+    g.gain.exponentialRampToValueAtTime(0.0008, now + n.start + n.dur);
+
+    osc.connect(g);
+    g.connect(sfxCtx.destination);
+    osc.start(now + n.start);
+    osc.stop(now + n.start + n.dur + 0.03);
+  });
+}
+
+// صوت اليأس: هبوط درامي ثقيل وحزين مع انزلاق ترددي منخفض
+function playDespairSound() {
+  if (!sfxEnabled) return;
+  ensureSfxContext();
+  const now = sfxCtx.currentTime;
+
+  const steps = [
+    { freqStart: 311.13, freqEnd: 293.66, start: 0.00, dur: 0.28, gain: 0.20 }, // Eb4 -> D4
+    { freqStart: 277.18, freqEnd: 246.94, start: 0.24, dur: 0.32, gain: 0.20 }, // Db4 -> B3
+    { freqStart: 220.00, freqEnd: 146.83, start: 0.52, dur: 0.65, gain: 0.24 }  // A3 -> D3 (هبوط يأس ثقيل)
+  ];
+
+  steps.forEach((s) => {
+    const osc = sfxCtx.createOscillator();
+    const filter = sfxCtx.createBiquadFilter();
+    const g = sfxCtx.createGain();
+
+    osc.type = 'sawtooth';
+    osc.frequency.setValueAtTime(s.freqStart, now + s.start);
+    osc.frequency.exponentialRampToValueAtTime(s.freqEnd, now + s.start + s.dur);
+
+    filter.type = 'lowpass';
+    filter.frequency.setValueAtTime(780, now + s.start);
+    filter.frequency.exponentialRampToValueAtTime(220, now + s.start + s.dur);
+
+    g.gain.setValueAtTime(0.001, now + s.start);
+    g.gain.linearRampToValueAtTime(s.gain, now + s.start + 0.03);
+    g.gain.exponentialRampToValueAtTime(0.0008, now + s.start + s.dur);
+
+    osc.connect(filter);
+    filter.connect(g);
+    g.connect(sfxCtx.destination);
+    osc.start(now + s.start);
+    osc.stop(now + s.start + s.dur + 0.04);
+  });
+}
+
+const _origSelectOption = selectOption;
+selectOption = function(idx) {
+  if (userAnswers[currentIndex] !== null) return;
+  const isRight = (idx === QUESTIONS[currentIndex].correct);
+  if (isRight) {
+    playVictorySound();
+  } else {
+    playDespairSound();
+  }
+  _origSelectOption(idx);
+};
+
+startTimer();
+renderQuestion();
+
+// ====== محرك الموسيقى الملحمية المدمج (Web Audio API) + دعم MP3 مخصص ======
+let audioCtx = null;
+let masterGain = null;
+let isMusicPlaying = false;
+let synthInterval = null;
+let usingCustomAudio = false;
+let currentVolume = 0.45;
+
+// تتابع كوردات ملحمي حزين وبطولي مستوحى من أجواء Attack on Titan (D minor -> Bb major -> F major -> C major -> Gm -> A7)
+const EPIC_CHORDS = [
+  { bass: 73.42, notes: [146.83, 174.61, 220.00, 293.66], melody: [587.33, 523.25, 440.00, 349.23] }, // Dm
+  { bass: 58.27, notes: [116.54, 174.61, 233.08, 293.66], melody: [466.16, 440.00, 392.00, 349.23] }, // Bb
+  { bass: 87.31, notes: [174.61, 220.00, 261.63, 349.23], melody: [523.25, 587.33, 659.25, 523.25] }, // F
+  { bass: 65.41, notes: [130.81, 196.00, 261.63, 329.63], melody: [493.88, 440.00, 392.00, 329.63] }, // C
+  { bass: 98.00, notes: [146.83, 196.00, 233.08, 293.66], melody: [466.16, 523.25, 587.33, 466.16] }, // Gm
+  { bass: 55.00, notes: [110.00, 164.81, 220.00, 277.18], melody: [440.00, 493.88, 554.37, 587.33] }  // A
+];
+let chordStep = 0;
+
+function playEpicChordStep() {
+  if (!audioCtx || !isMusicPlaying || usingCustomAudio) return;
+  const now = audioCtx.currentTime;
+  const chord = EPIC_CHORDS[chordStep % EPIC_CHORDS.length];
+  chordStep++;
+
+  // صوت تشيلو/باص عميق (Sub/Cello Bass)
+  const bassOsc = audioCtx.createOscillator();
+  const bassGain = audioCtx.createGain();
+  const bassFilter = audioCtx.createBiquadFilter();
+  bassOsc.type = 'sawtooth';
+  bassOsc.frequency.setValueAtTime(chord.bass, now);
+  bassFilter.type = 'lowpass';
+  bassFilter.frequency.setValueAtTime(240, now);
+  bassGain.gain.setValueAtTime(0.001, now);
+  bassGain.gain.exponentialRampToValueAtTime(0.32, now + 0.4);
+  bassGain.gain.exponentialRampToValueAtTime(0.001, now + 3.1);
+  bassOsc.connect(bassFilter);
+  bassFilter.connect(bassGain);
+  bassGain.connect(masterGain);
+  bassOsc.start(now);
+  bassOsc.stop(now + 3.2);
+
+  // وتريات أوركسترالية دافئة (Strings Pad)
+  chord.notes.forEach((freq) => {
+    const osc = audioCtx.createOscillator();
+    const g = audioCtx.createGain();
+    const filter = audioCtx.createBiquadFilter();
+    osc.type = 'triangle';
+    osc.frequency.setValueAtTime(freq, now);
+    filter.type = 'lowpass';
+    filter.frequency.setValueAtTime(900, now);
+    g.gain.setValueAtTime(0.001, now);
+    g.gain.exponentialRampToValueAtTime(0.11, now + 0.6);
+    g.gain.exponentialRampToValueAtTime(0.001, now + 3.1);
+    osc.connect(filter);
+    filter.connect(g);
+    g.connect(masterGain);
+    osc.start(now);
+    osc.stop(now + 3.2);
+  });
+
+  // لحن بيانو/أجراس درامي متتابع (Arpeggio Melody)
+  chord.melody.forEach((mFreq, idx) => {
+    const noteTime = now + idx * 0.72;
+    const mOsc = audioCtx.createOscillator();
+    const mGain = audioCtx.createGain();
+    mOsc.type = 'sine';
+    mOsc.frequency.setValueAtTime(mFreq, noteTime);
+    mGain.gain.setValueAtTime(0.001, noteTime);
+    mGain.gain.exponentialRampToValueAtTime(0.14, noteTime + 0.06);
+    mGain.gain.exponentialRampToValueAtTime(0.001, noteTime + 0.95);
+    mOsc.connect(mGain);
+    mGain.connect(masterGain);
+    mOsc.start(noteTime);
+    mOsc.stop(noteTime + 1.0);
+  });
+}
+
+function toggleEpicMusic() {
+  const btn = document.getElementById('musicToggleBtn');
+  const icon = document.getElementById('musicBtnIcon');
+  const label = document.getElementById('musicBtnLabel');
+  const eq = document.getElementById('eqBars');
+  const customPlayer = document.getElementById('customAudioPlayer');
+
+  if (!isMusicPlaying) {
+    isMusicPlaying = true;
+    btn.classList.add('playing');
+    icon.textContent = '⏸️';
+    label.textContent = 'إيقاف الموسيقى مؤقتاً';
+    eq.classList.add('active');
+
+    if (usingCustomAudio) {
+      customPlayer.volume = currentVolume;
+      customPlayer.play();
+    } else {
+      if (!audioCtx) {
+        audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+        masterGain = audioCtx.createGain();
+        masterGain.gain.setValueAtTime(currentVolume, audioCtx.currentTime);
+        masterGain.connect(audioCtx.destination);
+      }
+      if (audioCtx.state === 'suspended') {
+        audioCtx.resume();
+      }
+      playEpicChordStep();
+      synthInterval = setInterval(playEpicChordStep, 2900);
+    }
+  } else {
+    isMusicPlaying = false;
+    btn.classList.remove('playing');
+    icon.textContent = '▶️';
+    label.textContent = 'تشغيل الموسيقى الملحمية';
+    eq.classList.remove('active');
+
+    if (usingCustomAudio) {
+      customPlayer.pause();
+    } else {
+      clearInterval(synthInterval);
+    }
+  }
+}
+
+function changeMusicVolume(val) {
+  currentVolume = parseFloat(val);
+  const customPlayer = document.getElementById('customAudioPlayer');
+  if (customPlayer) customPlayer.volume = currentVolume;
+  if (masterGain && audioCtx) {
+    masterGain.gain.setValueAtTime(currentVolume, audioCtx.currentTime);
+  }
+}
+
+function loadCustomAudio(input) {
+  if (input.files && input.files[0]) {
+    const file = input.files[0];
+    const url = URL.createObjectURL(file);
+    const customPlayer = document.getElementById('customAudioPlayer');
+    clearInterval(synthInterval);
+    usingCustomAudio = true;
+    customPlayer.src = url;
+    customPlayer.volume = currentVolume;
+    document.getElementById('trackName').textContent = `🎵 ${file.name}`;
+
+    isMusicPlaying = true;
+    const btn = document.getElementById('musicToggleBtn');
+    btn.classList.add('playing');
+    document.getElementById('musicBtnIcon').textContent = '⏸️';
+    document.getElementById('musicBtnLabel').textContent = 'إيقاف الموسيقى مؤقتاً';
+    document.getElementById('eqBars').classList.add('active');
+    customPlayer.play();
+  }
+}
+
+</script>
+</body>
+</html>
